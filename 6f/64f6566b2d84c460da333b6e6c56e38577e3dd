@@ -1,0 +1,32 @@
+crates/longshore_statechart/tests/model/nets.above.p.txt
+  s_a375535e65b4f9::t_480f29377807b2 1-4
+crates/longshore_statechart/tests/charts/nets.rs
+  s_a375535e65b4f9::t_480f29377807b2 27,44-46,131-132,162-185,188-218
+crates/longshore_statechart/tests/units/nets.rs
+  s_a375535e65b4f9::t_480f29377807b2 10-11,89-129,139-156
+crates/longshore_statechart/tests/model/nets.above.txt
+  s_a375535e65b4f9::t_480f29377807b2 1-9
+crates/longshore_statechart/src/qmodel.rs
+  s_a375535e65b4f9::t_0a1b508022e11d 195-197,208-209,214-218
+  s_a375535e65b4f9::t_ea3ef161ab0f59 219
+crates/longshore_statechart/tests/model/nets.shapes.qmodel
+  s_a375535e65b4f9::t_480f29377807b2 50-60
+crates/longshore_statechart/tests/model/nets.inner.txt
+  s_a375535e65b4f9::t_480f29377807b2 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6f64f6566b2d84c460da333b6e6c56e38577e3dd",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
