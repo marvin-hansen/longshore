@@ -1,0 +1,29 @@
+crates/longshore_statechart/tests/props/drawn.rs
+  s_a375535e65b4f9::t_8807bb1d1298d0 92-95,131-135
+  s_a375535e65b4f9::t_dcf570052234a3 1-91,96-130,136-171
+crates/longshore_statechart/tests/props/walks.rs
+  s_a375535e65b4f9::t_704281197e452f 1-99
+crates/longshore_statechart/tests/props/random.rs
+  s_a375535e65b4f9::t_8807bb1d1298d0 153-159
+  s_a375535e65b4f9::t_efde0726763375 6-12,16,21-26,29-31,33,37,67,73,78,80-83,121-122,132-133,135-137,139-140,150-152,166-167,175,178-186,190-191,193-201,209,219-235,242-245,247-249,274-277
+  s_a375535e65b4f9::t_0da77e4b810dd5 255
+  s_a375535e65b4f9::t_644af12d448412 62-65,68-72,79
+crates/longshore_statechart/tests/props/main.rs
+  s_a375535e65b4f9::t_6d57e3e01ff389 17-18,37-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8ebcd100ac78a3352fb36de835c8c897855a3e5f",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
