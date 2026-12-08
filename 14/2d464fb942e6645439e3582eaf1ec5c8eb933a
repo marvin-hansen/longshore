@@ -1,0 +1,167 @@
+.cargo/mutants.toml
+  s_a375535e65b4f9::t_cc2710a63e9da0 14-60,64,75-97
+.github/workflows/ci.yml
+  s_a375535e65b4f9::t_be0c0b60e66a6f 177-182
+.github/workflows/fuzz.yml
+  s_a375535e65b4f9::t_1bc6fd1e30a071 6-8,40-76,79,85
+.no-mistakes.yaml
+  s_a375535e65b4f9::t_179b3ff42dbbb1 3-7
+Cargo.toml
+  s_a375535e65b4f9::t_4b55a4323182b9 56-59
+crates/longshore_common/Cargo.toml
+  s_a375535e65b4f9::t_c487a066c599d8 25
+crates/longshore_crc/tests/checksum/props.rs
+  s_a375535e65b4f9::t_32436064e75d9d 13-16,37-68,133-148
+crates/longshore_dns/Cargo.toml
+  s_a375535e65b4f9::t_e0da322b24186b 24-27
+crates/longshore_dns/src/codec/limit_tests.rs
+  s_a375535e65b4f9::t_296ec63593b0ef 249-285
+crates/longshore_dns/tests/dns/resolv_props.rs
+  s_a375535e65b4f9::t_ffe16388cd94c5 1-87
+crates/longshore_file/Cargo.toml
+  s_a375535e65b4f9::t_488a3279de9696 22
+crates/longshore_http_client/Cargo.toml
+  s_a375535e65b4f9::t_66c6b205b00682 44
+crates/longshore_http_client/src/chunked/tests.rs
+  s_a375535e65b4f9::t_c4a72b7c4fa8bb 79-80
+crates/longshore_http_client/src/head.rs
+  s_a375535e65b4f9::t_47b4f4f5d94cf7 218,222,228
+crates/longshore_http_client/src/server/describing.rs
+  s_a375535e65b4f9::t_424ade615a7d50 208-210,229-230,254-259
+crates/longshore_http_client/src/server/xml.rs
+  s_a375535e65b4f9::t_410c84d06a778a 7-20
+crates/longshore_http_client/tests/http/s3_semantics/queries.rs
+  s_a375535e65b4f9::t_1acb1210ca1ae1 7-8,248-276
+crates/longshore_mailbox/Cargo.toml
+  s_a375535e65b4f9::t_e3b67659a86c50 30
+crates/longshore_s3/Cargo.toml
+  s_a375535e65b4f9::t_6e4cd27cf89255 57,161-164
+crates/longshore_s3/tests/store/fields_props.rs
+  s_a375535e65b4f9::t_5bb00b09f1ffa2 1-117
+crates/longshore_s3_cache/src/bin/longshore-cached/pem.rs
+  s_a375535e65b4f9::t_149e44383c629f 18-21
+crates/longshore_s3_cache/src/bin/longshore-cached/pem_tests.rs
+  s_a375535e65b4f9::t_17aa580f2265fe 31-37
+crates/longshore_s3_cache/src/bin/longshore-cached/program.rs
+  s_a375535e65b4f9::t_9acf1c5b6ba9f2 389-390,394
+crates/longshore_s3_cache/src/bin/longshore-cached/program_tests.rs
+  s_a375535e65b4f9::t_a43316fb73a72f 145-154
+crates/longshore_s3_cache/src/store/format.rs
+  s_a375535e65b4f9::t_33f0ed876eac1f 394-396
+crates/longshore_s3_cache/src/store/format_props_tests.rs
+  s_a375535e65b4f9::t_0d590a627e5cfb 1-127
+crates/longshore_statechart/Cargo.toml
+  s_a375535e65b4f9::t_c4dc415fdf909b 23
+crates/longshore_statechart/src/check.rs
+  s_a375535e65b4f9::t_4b96dc1dced9eb 11,163-171,238-255
+crates/longshore_statechart/src/counts.rs
+  s_a375535e65b4f9::t_609eed4516bd4f 79-80,82
+crates/longshore_statechart/src/cover.rs
+  s_a375535e65b4f9::t_96c48c9239aea1 19-28,66,85-86
+crates/longshore_statechart/src/coverage.rs
+  s_a375535e65b4f9::t_9eacda9eeed70d 33,39,79-81
+crates/longshore_statechart/src/qmodel.rs
+  s_a375535e65b4f9::t_1f8d48f8dcd3b4 210
+crates/longshore_statechart/tests/props/main.rs
+  s_a375535e65b4f9::t_5a4f89c047ff48 9-10,30-31
+crates/longshore_statechart/tests/props/random.rs
+  s_a375535e65b4f9::t_a8423cb228e786 17,172
+crates/longshore_statechart/tests/props/refusals.rs
+  s_a375535e65b4f9::t_101308c377c2c4 1-212
+crates/longshore_statechart/tests/units/edges.rs
+  s_a375535e65b4f9::t_923214ece944e0 1-134
+crates/longshore_statechart/tests/units/main.rs
+  s_a375535e65b4f9::t_c7b704212facd4 19-20
+crates/longshore_tcp/Cargo.toml
+  s_a375535e65b4f9::t_4d2961e4b97634 41
+crates/longshore_tcp/tests/tcp/model/baseline.rs
+  s_a375535e65b4f9::t_d22bd3c985738a 30-36,42,71-78
+crates/longshore_tls/src/record/tests.rs
+  s_a375535e65b4f9::t_8fa226bbad7fc5 21,24,30,35-42
+crates/longshore_wal/Cargo.toml
+  s_a375535e65b4f9::t_d9cfb7657661d7 27
+crates/longshore_wal/src/report.rs
+  s_a375535e65b4f9::t_6a68d8b1768db5 121-130
+crates/longshore_wal/tests/README.md
+  s_a375535e65b4f9::t_395f340267e7b7 44-46,51,68,180-183,195,199,206,224,229,243,287-288,333-334,486-488,598-600
+crates/longshore_wal/tests/model/campaigns.rs
+  s_a375535e65b4f9::t_2e9428dcf88df0 202-204,242,244-245,249-276
+crates/longshore_wal/tests/units/main.rs
+  s_a375535e65b4f9::t_b8d7312ee05614 30,48
+crates/longshore_wal/tests/units/pr83_report.rs
+  s_a375535e65b4f9::t_d1358bd439c947 1-50
+crates/longshore_wal/tests/units/review/opening.rs
+  s_a375535e65b4f9::t_0a6607cd001a64 287-290
+crates/longshore_wal/tests/units/review/repairs.rs
+  s_a375535e65b4f9::t_a11e0e6a7324c5 276-282,294-306
+crates/longshore_wal/tests/units/rig.rs
+  s_a375535e65b4f9::t_be9a568379c960 224-225,227
+crates/longshore_wal/tests/units/spied.rs
+  s_a375535e65b4f9::t_7a6c4d3a3a2133 1-30
+docs/testing.md
+  s_a375535e65b4f9::t_e57df2b2443568 25,85,95-97,115-132,143-169,172-177
+docs/wal.md
+  s_a375535e65b4f9::t_d9773c7a562699 6,12-13,352,545,547
+fuzz/Cargo.lock
+  s_a375535e65b4f9::t_12953bac003d23 20-64,88-96,124-160,257,265,404-419,429-471,490-495,520-532,564-572,575,577,615-644,683-724,734-763,867,878,993-1020
+fuzz/Cargo.toml
+  s_a375535e65b4f9::t_edb9638d44475c 39-45,50-52,54-56,63-64,67-69,161-244
+fuzz/fuzz_targets/cache_config.rs
+  s_a375535e65b4f9::t_b8cb74010f415e 1-83
+fuzz/fuzz_targets/cache_log.rs
+  s_a375535e65b4f9::t_81591cec2aaaa0 1-91
+fuzz/fuzz_targets/cache_program.rs
+  s_a375535e65b4f9::t_ddb635d6ca3acb 1-287
+fuzz/fuzz_targets/crc_kernels.rs
+  s_a375535e65b4f9::t_5a7f5812fc6936 1-65
+fuzz/fuzz_targets/dns_resolv_conf.rs
+  s_a375535e65b4f9::t_c1bb67637d60f5 1-45
+fuzz/fuzz_targets/erase_response.rs
+  s_a375535e65b4f9::t_1c25404935e866 1-93
+fuzz/fuzz_targets/http_chunked.rs
+  s_a375535e65b4f9::t_89f5243ca9950d 1-134
+fuzz/fuzz_targets/http_server.rs
+  s_a375535e65b4f9::t_353ed1937488a4 1-380
+fuzz/fuzz_targets/http_server/readers.rs
+  s_a375535e65b4f9::t_fff19e4cd749c9 1-80
+fuzz/fuzz_targets/http_server/world.rs
+  s_a375535e65b4f9::t_3354b49a497153 1-343
+fuzz/fuzz_targets/s3_fields.rs
+  s_a375535e65b4f9::t_a17e5c6fc7eaf2 1-104
+fuzz/fuzz_targets/s3_files.rs
+  s_a375535e65b4f9::t_8a15b8a6ef4c40 1-75
+fuzz/fuzz_targets/sigv4_verify.rs
+  s_a375535e65b4f9::t_5cc57433f1cca2 1-51
+fuzz/fuzz_targets/tls_handshake.rs
+  s_a375535e65b4f9::t_6e4e51c61b713a 1-175
+fuzz/fuzz_targets/wal_open.rs
+  s_a375535e65b4f9::t_f239bdce735379 14-17,24,199-207,244-250,252,265
+scripts/changed.py
+  s_a375535e65b4f9::t_704259d6649218 1-296
+scripts/changed_test.py
+  s_a375535e65b4f9::t_e2905243304b5f 1-149
+scripts/fuzz.sh
+  s_a375535e65b4f9::t_973b4eef914559 7-9
+scripts/test-changed.sh
+  s_a375535e65b4f9::t_17a4a598b1af65 7-8,14-28,46,56-84,86-87
+scripts/test-explore.sh
+  s_a375535e65b4f9::t_05bc1761a60589 209-211,213
+scripts/test-mutants.sh
+  s_a375535e65b4f9::t_ffe98dd9ac6092 7-12,15-16,20-21,31-36,41-42,44-45,51-52,61,66-77,98-101,103,109,129-144,148-177,180-193,195-196,198-201
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "142d464fb942e6645439e3582eaf1ec5c8eb933a",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
