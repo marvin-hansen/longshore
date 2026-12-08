@@ -1,0 +1,20 @@
+.cargo/mutants.toml
+  s_a375535e65b4f9::t_eb70993ab3c3f2 224-248
+  s_a375535e65b4f9::t_2324f9bda6dcca 150-157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "47ec344f0b83c75dce24edc56d445387952ffa50",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
