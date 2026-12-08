@@ -1,0 +1,19 @@
+crates/longshore_statechart/tests/units/fixtures.rs
+  s_a375535e65b4f9::t_c6ad3ff63c4880 344-345,349-350,364-365,369-382
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "320ee923a1a84d2d85c1863f6182e5e0dcbcefd0",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
