@@ -1,0 +1,25 @@
+docs/statechart.md
+  s_a375535e65b4f9::t_48b0bb13548e15 789-793,834-838,860,865-874,886-889
+  s_a375535e65b4f9::t_929ca748766fd9 241-245,410-413,417,419-421,423,470,473-475
+  s_a375535e65b4f9::t_22239e7d5fa671 955-956
+  s_a375535e65b4f9::t_81220f2d677434 862-864
+  s_a375535e65b4f9::t_5d82aff8867eb8 861,950-954
+crates/longshore_statechart/README.md
+  s_a375535e65b4f9::t_1801b460cdc15e 15-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4be9be9aa237e1a0c7d844bed91fef2d7eae8f0a",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
