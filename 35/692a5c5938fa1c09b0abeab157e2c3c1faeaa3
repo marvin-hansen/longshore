@@ -1,0 +1,44 @@
+scripts/test-mutants.sh
+  s_a375535e65b4f9::t_805b842831082f 137-150,152,157
+crates/longshore_wal/tests/units/mutants/opening.rs
+  s_a375535e65b4f9::t_805b842831082f 1-188
+docs/testing.md
+  s_a375535e65b4f9::t_805b842831082f 122-129
+crates/longshore_wal/tests/units/mutants/copies.rs
+  s_a375535e65b4f9::t_805b842831082f 1-79
+crates/longshore_wal/tests/props/blocks.rs
+  s_a375535e65b4f9::t_805b842831082f 87
+.cargo/mutants.toml
+  s_a375535e65b4f9::t_805b842831082f 19-22,55-60,62-64,103-210
+crates/longshore_wal/tests/props/edges.rs
+  s_a375535e65b4f9::t_805b842831082f 1-87
+crates/longshore_wal/tests/units/mutants.rs
+  s_a375535e65b4f9::t_805b842831082f 1-29
+crates/longshore_wal/tests/props/main.rs
+  s_a375535e65b4f9::t_805b842831082f 13-14
+  s_a375535e65b4f9::t_b6c24ed40eef13 12
+crates/longshore_wal/tests/units/mutants/failures.rs
+  s_a375535e65b4f9::t_805b842831082f 1-125
+crates/longshore_wal/tests/units/numbers.rs
+  s_a375535e65b4f9::t_805b842831082f 69-77,81,134-138,148
+crates/longshore_wal/tests/units/main.rs
+  s_a375535e65b4f9::t_805b842831082f 26
+crates/longshore_wal/tests/README.md
+  s_a375535e65b4f9::t_cf01114855ab09 44-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "35692a5c5938fa1c09b0abeab157e2c3c1faeaa3",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
