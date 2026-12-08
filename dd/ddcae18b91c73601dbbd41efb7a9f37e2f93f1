@@ -1,0 +1,46 @@
+crates/longshore_dns/src/codec/limit_tests.rs
+  s_a375535e65b4f9::t_a4eab968c97f32 249-285
+crates/longshore_tls/src/record/tests.rs
+  s_a375535e65b4f9::t_b6096146f0014a 35-39,41
+  s_a375535e65b4f9::t_1c8422c6677bd3 40
+  s_a375535e65b4f9::t_ddc9e5aa3b6394 21,24,30
+  s_a375535e65b4f9::t_4bb964d00d6b2b 42
+.github/workflows/ci.yml
+  s_a375535e65b4f9::t_18b24366168cfb 177-182
+crates/longshore_http_client/src/head.rs
+  s_a375535e65b4f9::t_8b88da5632f7ab 218,222,228
+docs/testing.md
+  s_a375535e65b4f9::t_7aea8d09c0162d 115-131
+  s_a375535e65b4f9::t_f029ea58c581c4 95-97
+  s_a375535e65b4f9::t_a2b50763d9264b 85
+  s_a375535e65b4f9::t_a857040c1621e8 132
+scripts/test-mutants.sh
+  s_a375535e65b4f9::t_afdf7c654e118e 32-34
+  s_a375535e65b4f9::t_d2d5acfc67bc47 129-144,148-177,180-193,195-196,198-201
+  s_a375535e65b4f9::t_d0d681629b6a01 41-42,44-45
+  s_a375535e65b4f9::t_d63b3856360028 7-12,15-16,20-21,31,36,51-52,61,66-77,98-101,103,109
+  s_a375535e65b4f9::t_32dc78cec05645 35
+crates/longshore_http_client/src/chunked/tests.rs
+  s_a375535e65b4f9::t_f899739bfc74bf 79-80
+.cargo/mutants.toml
+  s_a375535e65b4f9::t_63d6f1cb425851 75-81,95-97
+  s_a375535e65b4f9::t_448a121746d192 14-29,37-60,64
+  s_a375535e65b4f9::t_5b7f061c2ee592 30-36
+  s_a375535e65b4f9::t_aece9155710550 82-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ddddcae18b91c73601dbbd41efb7a9f37e2f93f1",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
