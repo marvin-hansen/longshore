@@ -1,0 +1,24 @@
+crates/longshore_statechart/tests/units/deep.rs
+  s_a375535e65b4f9::t_7e22642906dcb3 33
+  s_a375535e65b4f9::t_20d2fdc54bd304 32,34-40
+crates/longshore_statechart/tests/charts/deep.rs
+  s_a375535e65b4f9::t_20d2fdc54bd304 14,148-149
+crates/longshore_statechart/tests/props/worlds.rs
+  s_a375535e65b4f9::t_20d2fdc54bd304 184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "77015cd5ec45af6511e2bd11115259c2663a3ac6",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
