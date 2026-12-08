@@ -1,0 +1,20 @@
+crates/longshore_statechart/tests/props/refusals.rs
+  s_a375535e65b4f9::t_f205856709b4d4 190-192
+  s_a375535e65b4f9::t_98c72b94392eed 37,39-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "edbd92d46e837ae01161b3b6c835e82ecde26f6c",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
