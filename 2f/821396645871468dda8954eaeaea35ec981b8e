@@ -1,0 +1,93 @@
+crates/longshore_wal/src/append.rs
+  s_a375535e65b4f9::t_6289572a5be3d0 98,115-181
+crates/longshore_wal/src/area.rs
+  s_a375535e65b4f9::t_2877dce146199b 47-50,55
+crates/longshore_wal/src/barrier.rs
+  s_a375535e65b4f9::t_50e2b54e5f574b 83-86
+crates/longshore_wal/src/config.rs
+  s_a375535e65b4f9::t_67a385df2d8732 106,109-111,182
+crates/longshore_wal/src/copies.rs
+  s_a375535e65b4f9::t_dea28f4718b46a 18-22,32-38,65,69-71,75-82,85,87,129
+crates/longshore_wal/src/digest.rs
+  s_a375535e65b4f9::t_a92601b236056a 23,54-55,81-82,107
+crates/longshore_wal/src/disk.rs
+  s_a375535e65b4f9::t_fd7debe423f5a1 130-131
+crates/longshore_wal/src/entry.rs
+  s_a375535e65b4f9::t_f44cc73c8b8216 89-90,184,191,201-208,256
+crates/longshore_wal/src/event.rs
+  s_a375535e65b4f9::t_c8c3870bd56157 182,186
+crates/longshore_wal/src/judge.rs
+  s_a375535e65b4f9::t_12293f2188d47e 115,123-124
+crates/longshore_wal/src/judge/settle.rs
+  s_a375535e65b4f9::t_2a168223d74cdb 60-63,127-132
+crates/longshore_wal/src/logs.rs
+  s_a375535e65b4f9::t_ea899e3c6e12c8 33-34,113,157-160,228,255-256,295-299
+crates/longshore_wal/src/make.rs
+  s_a375535e65b4f9::t_91bb8299ff69f2 82,85-91,94-97,210-212,328-329,331-369,371
+crates/longshore_wal/src/open.rs
+  s_a375535e65b4f9::t_e1c9928bc88837 193-195,200
+crates/longshore_wal/src/ops.rs
+  s_a375535e65b4f9::t_12e4710a9b9add 198-204,299-301
+crates/longshore_wal/src/raw.rs
+  s_a375535e65b4f9::t_7fa7173c2cd18d 96
+crates/longshore_wal/src/read.rs
+  s_a375535e65b4f9::t_9c72820c1481b3 112,114,116,118,127-128
+crates/longshore_wal/src/repair.rs
+  s_a375535e65b4f9::t_2b4d3cc510ee26 69,114,185-187,251-254
+crates/longshore_wal/src/route.rs
+  s_a375535e65b4f9::t_49225e08e574bb 103-104,146,163-175,257-258,262,296
+crates/longshore_wal/src/state.rs
+  s_a375535e65b4f9::t_de8e8f6c127026 143-146,203,205,287,326,337-349
+crates/longshore_wal/src/state/chain.rs
+  s_a375535e65b4f9::t_966f4bfc63a3cc 24-25
+crates/longshore_wal/src/walk.rs
+  s_a375535e65b4f9::t_13c1da258c50e9 194-198,219-220,224-227
+crates/longshore_wal/tests/README.md
+  s_a375535e65b4f9::t_f27c8a548af4f5 35-36,43,45,70-71
+crates/longshore_wal/tests/props/blocks.rs
+  s_a375535e65b4f9::t_84dabc7bb1e7bc 104,149,370-374
+crates/longshore_wal/tests/props/main.rs
+  s_a375535e65b4f9::t_ad64bd5b17640a 6-7,26-28
+crates/longshore_wal/tests/props/set.rs
+  s_a375535e65b4f9::t_859df3f2339747 1-67
+crates/longshore_wal/tests/props/set/api.rs
+  s_a375535e65b4f9::t_22be309a336500 1-188
+crates/longshore_wal/tests/props/set/chaos.rs
+  s_a375535e65b4f9::t_9921d4f071dd45 1-162
+crates/longshore_wal/tests/props/set/codecs.rs
+  s_a375535e65b4f9::t_05c5a3d9978626 1-180
+crates/longshore_wal/tests/props/set/corrupt.rs
+  s_a375535e65b4f9::t_11f88b72f70658 1-178
+crates/longshore_wal/tests/props/set/edits.rs
+  s_a375535e65b4f9::t_e33a6a898546c2 1-277
+crates/longshore_wal/tests/props/set/entries.rs
+  s_a375535e65b4f9::t_92d15a3c7f19dc 1-124
+crates/longshore_wal/tests/props/set/faults.rs
+  s_a375535e65b4f9::t_1090d523da90da 1-351
+crates/longshore_wal/tests/props/set/formats.rs
+  s_a375535e65b4f9::t_46c506f20d8936 1-268
+crates/longshore_wal/tests/props/set/lifecycle.rs
+  s_a375535e65b4f9::t_f85adc4d4547a1 1-387
+crates/longshore_wal/tests/props/set/model.rs
+  s_a375535e65b4f9::t_c8d709a8f056cb 1-223
+crates/longshore_wal/tests/props/set/rig.rs
+  s_a375535e65b4f9::t_5bec3b30555b71 1-315
+crates/longshore_wal/tests/units/numbers.rs
+  s_a375535e65b4f9::t_2911eec73550c8 97-100,105,116-118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2f821396645871468dda8954eaeaea35ec981b8e",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
