@@ -1,0 +1,26 @@
+crates/longshore_s3_cache/src/bin/longshore-cached/pem_tests.rs
+  s_a375535e65b4f9::t_f59e71ba2c76e0 31-37
+crates/longshore_s3_cache/src/bin/longshore-cached/program_tests.rs
+  s_a375535e65b4f9::t_eeb3bac2b784ea 146-154
+  s_a375535e65b4f9::t_dce63a18d39240 145
+crates/longshore_s3_cache/src/bin/longshore-cached/pem.rs
+  s_a375535e65b4f9::t_358d857b59f27d 18-21
+crates/longshore_s3_cache/src/bin/longshore-cached/program.rs
+  s_a375535e65b4f9::t_ff5dc174988aa8 389-390,394
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c697667294763d70a657924aa481567c1cbbf663",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
