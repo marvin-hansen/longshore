@@ -1,0 +1,22 @@
+openspec/changes/add-statechart/design.md
+  s_a375535e65b4f9::t_9363fd74eddbd7 661-662,689-690,713-725
+  s_a375535e65b4f9::t_f8d06ff9a075e7 726
+openspec/changes/add-statechart/tasks.md
+  s_a375535e65b4f9::t_9363fd74eddbd7 26,30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "60278cdecfaa3127ea844837fc0f4f355c66eb3a",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
