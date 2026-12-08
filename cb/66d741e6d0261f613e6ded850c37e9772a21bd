@@ -1,0 +1,31 @@
+openspec/changes/add-statechart/tasks.md
+  s_a375535e65b4f9::t_9e8c17dda29ec6 32
+docs/statechart.md
+  s_a375535e65b4f9::t_c2b9809bf310fa 1-406,410-609,613-614,618-710,712-718,721-744,747-952
+  s_a375535e65b4f9::t_ab37f1e20d1f9c 610-612,615-617
+  s_a375535e65b4f9::t_e1907449455417 719-720
+  s_a375535e65b4f9::t_7bf11b4df19eee 745-746
+  s_a375535e65b4f9::t_056ae5f606ec4f 407-409
+  s_a375535e65b4f9::t_2cf12a118531b5 711
+README.md
+  s_a375535e65b4f9::t_e9c44e71da6b5e 190
+  s_a375535e65b4f9::t_87f1789c2e9093 229
+crates/longshore_statechart/README.md
+  s_a375535e65b4f9::t_053dbd8fdbae42 10-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cb66d741e6d0261f613e6ded850c37e9772a21bd",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
