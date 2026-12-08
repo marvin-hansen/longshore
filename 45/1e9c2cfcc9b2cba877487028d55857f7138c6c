@@ -1,0 +1,21 @@
+crates/longshore_statechart/tests/units/paper.rs
+  s_a375535e65b4f9::t_7b9427668b675c 57-89,91-103,108-109,112,114-117,122,124,126-130
+openspec/changes/add-statechart/tasks.md
+  s_a375535e65b4f9::t_2986efa46ff6d5 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "451e9c2cfcc9b2cba877487028d55857f7138c6c",
+  "prompts": {},
+  "sessions": {
+    "s_a375535e65b4f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "62a73345-0908-4f59-905a-c4f53cad35e0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
