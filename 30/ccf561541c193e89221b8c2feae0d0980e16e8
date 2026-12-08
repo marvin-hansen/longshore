@@ -1,0 +1,23 @@
+crates/longshore_wal/tests/README.md
+  s_341ec28cdfb3b8::t_c2789eeb2e8200 70
+  s_341ec28cdfb3b8::t_d4b4f7fa16b7ad 451-453
+  s_341ec28cdfb3b8::t_ecb531fa9d2b1b 45
+docs/testing.md
+  s_341ec28cdfb3b8::t_be576baa8aa97c 71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "30ccf561541c193e89221b8c2feae0d0980e16e8",
+  "prompts": {},
+  "sessions": {
+    "s_341ec28cdfb3b8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a0138ff9-7610-4f95-9bda-604a92bbee39",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
