@@ -1,0 +1,40 @@
+openspec/changes/add-core-generation/specs/statecharts/spec.md
+  s_f0872f3fef359c::t_e11d1c8116781b 3-157
+openspec/changes/add-vsr/proposal.md
+  s_f0872f3fef359c::t_589ff103652d80 59-61,83,86-87
+openspec/changes/add-vsr/design.md
+  s_f0872f3fef359c::t_589ff103652d80 75-81,125,510
+openspec/changes/add-core-generation/specs/model-checking/spec.md
+  s_f0872f3fef359c::t_f6b04eb0055c3a 17-19
+  s_f0872f3fef359c::t_cdd94de56450fd 3-16,20-34
+openspec/changes/add-core-generation/tasks.md
+  s_f0872f3fef359c::t_877c93a3fa4866 4-55
+openspec/changes/add-core-generation/proposal.md
+  s_f0872f3fef359c::t_f6b04eb0055c3a 20-21
+  s_f0872f3fef359c::t_d98a4b4d7e1cba 1-19,22-94
+openspec/changes/add-core-generation/design.md
+  s_f0872f3fef359c::t_f6b04eb0055c3a 107,115-120,300-302,461-462
+  s_f0872f3fef359c::t_d927f1eec081df 2-106,108-114,123-299,303-460
+openspec/design/vsr-verification.md
+  s_f0872f3fef359c::t_589ff103652d80 3,13-14,34,38,49,79-80,321,323-326,355,357-359,423,459,544-545
+openspec/changes/add-vsr/specs/model-checking/spec.md
+  s_f0872f3fef359c::t_589ff103652d80 23-24,46-47
+openspec/changes/add-vsr/tasks.md
+  s_f0872f3fef359c::t_589ff103652d80 12,23,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3dbf263f060b6572eb3660810d7f197180098d15",
+  "prompts": {},
+  "sessions": {
+    "s_f0872f3fef359c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "84c651c4-0914-4488-91f6-f58b5be6ab44",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
