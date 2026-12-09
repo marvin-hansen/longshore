@@ -1,0 +1,64 @@
+openspec/changes/add-vsr/specs/model-checking/spec.md
+  s_cba3d3a8c11eb1::t_2daeb00d283505 6-8,18-25,40-47
+openspec/changes/add-vsr/specs/replication/spec.md
+  s_cba3d3a8c11eb1::t_9303048869b301 79-90,96-102
+  s_cba3d3a8c11eb1::t_951724f1899af6 108-117,123-129
+  s_cba3d3a8c11eb1::t_a83dcc0ea7ad48 170-176,182-184
+  s_cba3d3a8c11eb1::t_417f655750c703 141-151
+  s_cba3d3a8c11eb1::t_8fa650417b0d6c 39-46,52-58
+  s_cba3d3a8c11eb1::t_277608beb5d103 271-277
+  s_cba3d3a8c11eb1::t_80b02fb5f1c59c 248-252,256-257
+  s_cba3d3a8c11eb1::t_20a95998592a05 191-196,202-204
+  s_cba3d3a8c11eb1::t_cbc869e37b33dc 59
+  s_cba3d3a8c11eb1::t_5868ba0cebe8e3 103
+  s_cba3d3a8c11eb1::t_1161ccc4104255 130
+  s_cba3d3a8c11eb1::t_382759efec54c1 185
+  s_cba3d3a8c11eb1::t_099ee7860ad7f8 205
+  s_cba3d3a8c11eb1::t_b04df0e5f04e9d 278
+openspec/changes/add-vsr/tasks.md
+  s_cba3d3a8c11eb1::t_ea8d94f99be2d7 49
+  s_cba3d3a8c11eb1::t_9b412f39891f27 11-12
+  s_cba3d3a8c11eb1::t_b357a12dac6f69 4-6,10,23,41-42
+openspec/changes/add-vsr/design.md
+  s_cba3d3a8c11eb1::t_5a6a93ff3b800e 125-142
+  s_cba3d3a8c11eb1::t_7554fc77d777a6 439-449,453-456
+  s_cba3d3a8c11eb1::t_be95f0ba585d3b 247-253,255-268
+  s_cba3d3a8c11eb1::t_02251d536014cf 240-241,549-551
+  s_cba3d3a8c11eb1::t_f50c3d98c152aa 363-365,367,370-371
+  s_cba3d3a8c11eb1::t_660fb1dde640ce 512-524,530-531,534-538
+  s_cba3d3a8c11eb1::t_40416ce18219b7 610
+  s_cba3d3a8c11eb1::t_7d4c5815ad2d0d 157-167
+  s_cba3d3a8c11eb1::t_00a666615bd36a 343-349,354-358
+  s_cba3d3a8c11eb1::t_7989e862938239 169,173,175-197
+  s_cba3d3a8c11eb1::t_d85a258c4b984b 619-644
+  s_cba3d3a8c11eb1::t_a7f196f30a76cf 76-81
+  s_cba3d3a8c11eb1::t_6f56f88f414c57 408-411
+  s_cba3d3a8c11eb1::t_785f6d854e2b3a 507-511
+  s_cba3d3a8c11eb1::t_bd0f4f6d8a2b19 298-310,313-315,319-335
+  s_cba3d3a8c11eb1::t_a5edcf251d837e 421-427
+  s_cba3d3a8c11eb1::t_f989c72d3ded10 214-225,228-239
+  s_cba3d3a8c11eb1::t_390971be0d0370 242
+openspec/design/vsr-checking.md
+  s_cba3d3a8c11eb1::t_229c60167a3a65 7-9,27,30-32,34-35,75-79,134-135,137-138,144,256-258,417-422
+"openspec/design/VSR Distribution Protocol.md"
+  s_cba3d3a8c11eb1::t_4b8e056359b0b9 3-4,238-240,242-243,248-249,256-258,262-264,280-281
+  s_cba3d3a8c11eb1::t_100c670cf11df2 284-285,501-502,504-505
+openspec/changes/add-vsr/proposal.md
+  s_cba3d3a8c11eb1::t_b357a12dac6f69 35-36,59-61,67-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ac8b62dad28c9b790326813f9b3194fb9013ca50",
+  "prompts": {},
+  "sessions": {
+    "s_cba3d3a8c11eb1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "daac2c44-f323-491d-8818-0cc3fd13f97d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
