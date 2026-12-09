@@ -1,0 +1,66 @@
+openspec/changes/update-statechart-proofs/specs/model-checking/spec.md
+  s_f0872f3fef359c::t_017428e0cffb02 1-3,6-11,14-16,19-22,30-63
+  s_f0872f3fef359c::t_1199b114e96fde 4-5
+  s_f0872f3fef359c::t_84735d524954af 12-13
+  s_f0872f3fef359c::t_b6d0a6bc84df4f 17-18,23-29
+openspec/design/vsr-verification.md
+  s_f0872f3fef359c::t_43091ac6ed3335 709-714
+  s_f0872f3fef359c::t_a0f240d9eb30bf 54-57
+  s_f0872f3fef359c::t_d3952b9cda7fcb 3-4,14-15,22-24,38-39,43,87-90,331,333-337,366,368-370,434-436,472,705-708
+  s_f0872f3fef359c::t_5c21faad0c1b98 557-559
+openspec/changes/add-vsr/specs/model-checking/spec.md
+  s_f0872f3fef359c::t_5bb8b4edca14fb 49-62,70-81
+  s_f0872f3fef359c::t_43091ac6ed3335 63-69
+  s_f0872f3fef359c::t_4b4eabf0f86396 47-48
+  s_f0872f3fef359c::t_5c21faad0c1b98 23-25
+openspec/changes/update-statechart-proofs/tasks.md
+  s_f0872f3fef359c::t_623e297a549a36 1-13,15,17-21,23-30
+  s_f0872f3fef359c::t_84735d524954af 14,22
+  s_f0872f3fef359c::t_ff4fd835d806c7 31-43
+  s_f0872f3fef359c::t_ed08b400b56b25 16
+openspec/changes/add-vsr/tasks.md
+  s_f0872f3fef359c::t_43091ac6ed3335 12-13
+  s_f0872f3fef359c::t_dee8db2dd2b494 24,42-44
+openspec/changes/update-statechart-proofs/design.md
+  s_f0872f3fef359c::t_afd8fa7d5f497d 217-218,230-233,266-271,288-290,316-318,342-348,400-414
+  s_f0872f3fef359c::t_6b8e043b618f35 360-362
+  s_f0872f3fef359c::t_36f9ac9d07a712 26-28,33-34,36-38,50,55-65,99-110,210,212-216,219-229,234-259,261-262,264-265,272-286,291-304,307,309-311
+  s_f0872f3fef359c::t_77f26b067e6923 1-25,29-32,39-47,51-54,66-98,111-136,140-181,197-205,312,314-315,319-341,354-359,363-370,372-386
+  s_f0872f3fef359c::t_701c5e062cf5cb 371
+  s_f0872f3fef359c::t_7b7ab683e69dd5 35,48-49,182-196,211,260,263,287,305-306,308,313
+  s_f0872f3fef359c::t_84735d524954af 137-139,206-209,349-353,387-399
+openspec/changes/add-vsr/design.md
+  s_f0872f3fef359c::t_dee8db2dd2b494 75-91,151-154,539
+  s_f0872f3fef359c::t_43091ac6ed3335 92-107
+openspec/changes/update-statechart-proofs/specs/statecharts/spec.md
+  s_f0872f3fef359c::t_b6d0a6bc84df4f 69-99,105-121
+  s_f0872f3fef359c::t_84735d524954af 16-18
+  s_f0872f3fef359c::t_ff4fd835d806c7 101-104
+  s_f0872f3fef359c::t_6b8e043b618f35 27,152
+  s_f0872f3fef359c::t_6f4d029a1a8029 100
+  s_f0872f3fef359c::t_b95cf73b35990e 50-51
+  s_f0872f3fef359c::t_e04c6d10c74257 1-15,19-26,28-49,52-68,122-151,153-156
+openspec/changes/add-vsr/proposal.md
+  s_f0872f3fef359c::t_dee8db2dd2b494 59-64,86-87
+  s_f0872f3fef359c::t_7e98412a72429f 90-91
+openspec/changes/update-statechart-proofs/proposal.md
+  s_f0872f3fef359c::t_ff4fd835d806c7 39-55,68-69
+  s_f0872f3fef359c::t_c9f9897e3dcebd 1-38,56-57,61-67,70-80
+  s_f0872f3fef359c::t_84735d524954af 58-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "12b254c60fc98916118522f1fdf88cd068f36e12",
+  "prompts": {},
+  "sessions": {
+    "s_f0872f3fef359c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "84c651c4-0914-4488-91f6-f58b5be6ab44",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
