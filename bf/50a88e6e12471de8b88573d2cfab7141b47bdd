@@ -1,0 +1,49 @@
+"openspec/design/VSR Distribution Protocol.md"
+  s_f0872f3fef359c::t_fa89e71fa99bd2 371
+crates/longshore_wal/tests/README.md
+  s_f0872f3fef359c::t_fa89e71fa99bd2 72
+openspec/changes/add-vsr/tasks.md
+  s_f0872f3fef359c::t_fa89e71fa99bd2 12
+crates/longshore_wal/Cargo.toml
+  s_f0872f3fef359c::t_fa89e71fa99bd2 24,33
+openspec/changes/add-vsr/proposal.md
+  s_f0872f3fef359c::t_fa89e71fa99bd2 86
+crates/longshore_wal/src/life.rs
+  s_f0872f3fef359c::t_fa89e71fa99bd2 14
+Cargo.toml
+  s_f0872f3fef359c::t_fa89e71fa99bd2 54-55,57
+crates/longshore_wal/src/lib.rs
+  s_f0872f3fef359c::t_fa89e71fa99bd2 52
+crates/longshore_wal/tests/units/life.rs
+  s_f0872f3fef359c::t_fa89e71fa99bd2 8
+  s_f0872f3fef359c::t_21e33c83b4555a 12
+crates/longshore_wal/tests/model/cover.rs
+  s_f0872f3fef359c::t_21e33c83b4555a 24,100-104
+  s_f0872f3fef359c::t_fa89e71fa99bd2 6
+openspec/design/vsr-verification.md
+  s_f0872f3fef359c::t_fa89e71fa99bd2 74,79,323,326,345-346,365,483,495,501,604,706,708
+openspec/design/vsr-checking.md
+  s_f0872f3fef359c::t_fa89e71fa99bd2 324,442
+openspec/project.md
+  s_f0872f3fef359c::t_fa89e71fa99bd2 26,95
+README.md
+  s_f0872f3fef359c::t_fa89e71fa99bd2 189,228
+Cargo.lock
+  s_f0872f3fef359c::t_b683fc3b5d92b0 1022,1794-1798
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bf50a88e6e12471de8b88573d2cfab7141b47bdd",
+  "prompts": {},
+  "sessions": {
+    "s_f0872f3fef359c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "84c651c4-0914-4488-91f6-f58b5be6ab44",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
