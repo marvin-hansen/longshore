@@ -1,0 +1,21 @@
+fuzz/fuzz_targets/http_server/world.rs
+  s_f2e9fe41c12d7e::t_2484f74558f33e 258-261,263-265
+fuzz/Cargo.lock
+  s_f2e9fe41c12d7e::t_af56c706bc918f 369,809-813
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d9cb72302d1210ea0435b8d3f69f19fc5043d1c3",
+  "prompts": {},
+  "sessions": {
+    "s_f2e9fe41c12d7e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b590d5f1-4737-4c3c-8709-230765ddc3bd",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
