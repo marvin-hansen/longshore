@@ -1,0 +1,27 @@
+openspec/changes/move-wal-to-ultragraphdb/tasks.md
+  s_558434bca51836::t_8923c0c43a1846 1-36
+openspec/changes/move-wal-to-ultragraphdb/proposal.md
+  s_558434bca51836::t_f08b1765bf6708 1-49
+openspec/changes/move-wal-to-ultragraphdb/design.md
+  s_558434bca51836::t_3be1cfeab98726 1-98
+openspec/changes/move-wal-to-ultragraphdb/specs/model-checking/spec.md
+  s_558434bca51836::t_942a6c61432409 1-31
+openspec/changes/move-wal-to-ultragraphdb/specs/write-ahead-log/spec.md
+  s_558434bca51836::t_942a6c61432409 1-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b24542e6eeedae78f2b0627489059e935f87968f",
+  "prompts": {},
+  "sessions": {
+    "s_558434bca51836": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d8607a47-6494-4e36-874b-f83639dd326b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
