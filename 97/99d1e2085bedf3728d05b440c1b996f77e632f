@@ -1,0 +1,22 @@
+openspec/specs/model-checking/spec.md
+  s_558434bca51836::t_143ad760d405f6 322,332-352
+  s_558434bca51836::t_f52b4452fd6e55 353
+openspec/changes/archive/2026-12-11-move-wal-to-ultragraphdb/tasks.md
+  s_558434bca51836::t_f959a46f757cc5 18,35-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9799d1e2085bedf3728d05b440c1b996f77e632f",
+  "prompts": {},
+  "sessions": {
+    "s_558434bca51836": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d8607a47-6494-4e36-874b-f83639dd326b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
