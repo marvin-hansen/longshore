@@ -1,0 +1,96 @@
+crates/longshore_explore/README.md
+  s_558434bca51836::t_d0216452a5315c 1-24
+crates/longshore_mailbox/Cargo.toml
+  s_558434bca51836::t_d0216452a5315c 33-34
+crates/longshore_explore/src/lib.rs
+  s_558434bca51836::t_31cfce242293cb 1-21,30-43
+  s_558434bca51836::t_1b2326f114d6ef 22-29
+crates/longshore_s3/Cargo.toml
+  s_558434bca51836::t_d0216452a5315c 60-61
+crates/longshore_s3_cache/tests/model/main.rs
+  s_558434bca51836::t_267bdbe79ad5e5 30
+crates/longshore_s3_cache/Cargo.toml
+  s_558434bca51836::t_d0216452a5315c 72-73
+scripts/test-explore.sh
+  s_558434bca51836::t_3d891e399277b1 8
+crates/longshore_wal/Cargo.toml
+  s_558434bca51836::t_d0216452a5315c 34-35
+crates/longshore_http_client/tests/http/explore.rs
+  s_558434bca51836::t_267bdbe79ad5e5 15
+  s_558434bca51836::t_71a0b7990ae6f6 21-22
+crates/longshore_common/tests/sim/explore.rs
+  s_558434bca51836::t_71a0b7990ae6f6 19-20
+  s_558434bca51836::t_1eabe3c5203937 13
+openspec/project.md
+  s_558434bca51836::t_3d891e399277b1 134,138-139
+crates/longshore_s3_cache/tests/explore/main.rs
+  s_558434bca51836::t_71a0b7990ae6f6 42-43
+  s_558434bca51836::t_267bdbe79ad5e5 36
+crates/longshore_mailbox/tests/mailbox/model.rs
+  s_558434bca51836::t_267bdbe79ad5e5 23
+crates/longshore_common/Cargo.toml
+  s_558434bca51836::t_d0216452a5315c 27-28
+crates/longshore_explore/src/scenario.rs
+  s_558434bca51836::t_1b2326f114d6ef 1-356
+crates/longshore_stream/tests/stream/tls_explore.rs
+  s_558434bca51836::t_267bdbe79ad5e5 11
+crates/longshore_explore/src/arena.rs
+  s_558434bca51836::t_1b2326f114d6ef 1-226
+scripts/check-package-dev-deps.sh
+  s_558434bca51836::t_5df8e37829740c 50-52,54
+  s_558434bca51836::t_3d891e399277b1 7-8,10,32,53,57,60
+crates/longshore_http_client/Cargo.toml
+  s_558434bca51836::t_d0216452a5315c 45-46
+Cargo.toml
+  s_558434bca51836::t_d0216452a5315c 9,47-49
+crates/longshore_tcp/tests/tcp/model.rs
+  s_558434bca51836::t_1b2326f114d6ef 29
+  s_558434bca51836::t_267bdbe79ad5e5 11
+crates/longshore_stream/Cargo.toml
+  s_558434bca51836::t_d0216452a5315c 46-47
+crates/longshore_explore/src/model.rs
+  s_558434bca51836::t_1b2326f114d6ef 1-130
+crates/longshore_explore/Cargo.toml
+  s_558434bca51836::t_31cfce242293cb 1-21
+crates/longshore_explore/src/history.rs
+  s_558434bca51836::t_31cfce242293cb 1-71
+crates/longshore_s3/tests/client/model.rs
+  s_558434bca51836::t_267bdbe79ad5e5 24
+crates/longshore_wal/tests/model/main.rs
+  s_558434bca51836::t_71a0b7990ae6f6 24-25
+  s_558434bca51836::t_267bdbe79ad5e5 33
+  s_558434bca51836::t_3d891e399277b1 17
+crates/longshore_explore/src/run.rs
+  s_558434bca51836::t_1b2326f114d6ef 1-265
+crates/longshore_tcp/Cargo.toml
+  s_558434bca51836::t_d0216452a5315c 42-43
+crates/longshore_file/Cargo.toml
+  s_558434bca51836::t_d0216452a5315c 23-24
+crates/longshore_mailbox/tests/mailbox/explore.rs
+  s_558434bca51836::t_267bdbe79ad5e5 14
+  s_558434bca51836::t_71a0b7990ae6f6 20-21
+crates/longshore_s3/tests/store/s3_explore.rs
+  s_558434bca51836::t_267bdbe79ad5e5 17
+  s_558434bca51836::t_71a0b7990ae6f6 23-24
+crates/longshore_file/tests/model/main.rs
+  s_558434bca51836::t_1b2326f114d6ef 28
+  s_558434bca51836::t_267bdbe79ad5e5 39
+Cargo.lock
+  s_558434bca51836::t_7705fadb12ff71 48,50,182,184,317,319,694,696,705,707,714,723,725,740,742,881,900-907,914,925,937,952,973,991,1002,1030,1278,1280,1312,1314,1483,1485,1493,1495,1502,1504,1808
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c2adb7bb0a0b0a2d9d539210e21764caabd7efe9",
+  "prompts": {},
+  "sessions": {
+    "s_558434bca51836": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d8607a47-6494-4e36-874b-f83639dd326b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
