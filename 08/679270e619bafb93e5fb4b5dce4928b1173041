@@ -1,0 +1,19 @@
+fuzz/fuzz_targets/http_server/world.rs
+  s_548151729afa90::t_121daac34c84fc 257-263,265-266,268,337-338,340-342
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "08679270e619bafb93e5fb4b5dce4928b1173041",
+  "prompts": {},
+  "sessions": {
+    "s_548151729afa90": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a18f7d40-b591-4953-9482-270c78a66eb5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
