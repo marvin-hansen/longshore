@@ -1,0 +1,19 @@
+crates/longshore_s3_cache/tests/common/equiv/oracle.rs
+  s_548151729afa90::t_1c670ba06e482a 107-109,136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "15ae4767e9a80e316d89633e072cd6ec92dda9d0",
+  "prompts": {},
+  "sessions": {
+    "s_548151729afa90": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a18f7d40-b591-4953-9482-270c78a66eb5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
