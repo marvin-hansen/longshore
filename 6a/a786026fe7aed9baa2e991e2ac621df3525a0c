@@ -1,0 +1,19 @@
+openspec/specs/cache-storage/spec.md
+  s_548151729afa90::t_e5ab3c8baa92b2 298,306,308,310,314,316-318
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6aa786026fe7aed9baa2e991e2ac621df3525a0c",
+  "prompts": {},
+  "sessions": {
+    "s_548151729afa90": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a18f7d40-b591-4953-9482-270c78a66eb5",
+        "model": "unknown"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
