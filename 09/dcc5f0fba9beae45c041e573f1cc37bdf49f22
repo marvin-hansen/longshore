@@ -1,0 +1,64 @@
+crates/longshore_s3_cache/tests/store/saving.rs
+  s_548151729afa90::t_50512137b0684c 86,100-103,105-108
+crates/longshore_s3_cache/src/store/drive.rs
+  s_548151729afa90::t_eea7d64dfef9a4 165
+crates/longshore_s3_cache/tests/sim/equiv.rs
+  s_548151729afa90::t_627803de9e12f1 133-134,136,149-165
+  s_548151729afa90::t_2617d51e33099e 166-167
+crates/longshore_s3_cache/src/store/relog.rs
+  s_548151729afa90::t_eea7d64dfef9a4 34-39
+openspec/changes/update-cache-log-dir-sync/proposal.md
+  s_548151729afa90::t_25d50b1754c390 1-29
+crates/longshore_s3_cache/tests/store/plan.rs
+  s_548151729afa90::t_83959d6aebd39d 183,199-200,202,250,259
+  s_548151729afa90::t_8f04654eb414b6 203-204
+crates/longshore_s3_cache/src/store/rewrite_tests.rs
+  s_548151729afa90::t_f0d3477e7c6611 99-117
+  s_548151729afa90::t_0dae6729e5e068 98
+crates/longshore_s3_cache/src/store/newlog.rs
+  s_548151729afa90::t_7af4dfecd628a0 7-9,17,104-114,122-129
+  s_548151729afa90::t_08d1baf2a123c6 115-121
+  s_548151729afa90::t_004c28e6c6005b 130-131
+crates/longshore_s3_cache/src/store/sizes.rs
+  s_548151729afa90::t_eea7d64dfef9a4 219-222,227,230
+crates/longshore_s3_cache/src/store/log.rs
+  s_548151729afa90::t_eea7d64dfef9a4 121-123
+crates/longshore_s3_cache/tests/store/starting.rs
+  s_548151729afa90::t_a268622ab41c7e 132-134
+  s_548151729afa90::t_4b28384559b30f 135
+  s_548151729afa90::t_84dcdf5f7ffa85 131
+crates/longshore_s3_cache/src/store/logfile.rs
+  s_548151729afa90::t_7af4dfecd628a0 78-82
+openspec/changes/update-cache-log-dir-sync/specs/cache-storage/spec.md
+  s_548151729afa90::t_25d50b1754c390 1-15
+crates/longshore_s3_cache/tests/store/deck.rs
+  s_548151729afa90::t_2d654df428e31c 353-359
+crates/longshore_s3_cache/src/store/rewrite.rs
+  s_548151729afa90::t_eea7d64dfef9a4 28-31,87-89,201
+crates/longshore_s3_cache/src/store/boot.rs
+  s_548151729afa90::t_7af4dfecd628a0 24-27,107-113,124-126
+crates/longshore_s3_cache/src/store/handover.rs
+  s_548151729afa90::t_eea7d64dfef9a4 67-69,122-123,143-156,164-194,204-214
+  s_548151729afa90::t_08d1baf2a123c6 157-163
+  s_548151729afa90::t_0f30cbe767eb6f 18
+crates/longshore_s3_cache/src/store/tier.rs
+  s_548151729afa90::t_eea7d64dfef9a4 65-67,171
+openspec/changes/update-cache-log-dir-sync/tasks.md
+  s_548151729afa90::t_25d50b1754c390 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "09dcc5f0fba9beae45c041e573f1cc37bdf49f22",
+  "prompts": {},
+  "sessions": {
+    "s_548151729afa90": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a18f7d40-b591-4953-9482-270c78a66eb5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
