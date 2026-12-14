@@ -1,0 +1,49 @@
+Cargo.toml
+  s_548151729afa90::t_fe82e7d1aa795d 91
+crates/longshore_s3_cache/docs/cache.md
+  s_548151729afa90::t_36c2f71b21f9a1 716-718
+crates/longshore_s3_cache/docs/status.md
+  s_548151729afa90::t_502f6e75afe67b 77
+crates/longshore_s3_cache/src/store/boot.rs
+  s_548151729afa90::t_55b41221181088 18,25-27,29,91,105-117,128,262-264,268,279-280,284
+crates/longshore_s3_cache/src/store/digest.rs
+  s_548151729afa90::t_6a077cb71bc22f 340,359
+crates/longshore_s3_cache/src/store/format.rs
+  s_548151729afa90::t_40503287905ced 251-252
+crates/longshore_s3_cache/src/store/format_props_tests.rs
+  s_548151729afa90::t_6f2cc3ee6f62fb 36
+crates/longshore_s3_cache/src/store/format_tests.rs
+  s_548151729afa90::t_8de9b952ecf741 195-198
+crates/longshore_s3_cache/src/store/logfile.rs
+  s_548151729afa90::t_ad5566388a81f9 145
+crates/longshore_s3_cache/src/store/replay.rs
+  s_548151729afa90::t_da2050e9a0e61e 29,39,41,72-73
+crates/longshore_s3_cache/tests/explore/main.rs
+  s_548151729afa90::t_7f14820d009d23 397-398,400-403
+crates/longshore_s3_cache/tests/store/marked.rs
+  s_548151729afa90::t_a4e63367f0b41d 145-149,202
+openspec/changes/update-cache-drop-mark-retract/proposal.md
+  s_548151729afa90::t_e9682b4b21ed12 1-13
+openspec/changes/update-cache-drop-mark-retract/specs/cache-storage/spec.md
+  s_548151729afa90::t_c1d528c56b6749 1-35
+openspec/changes/update-cache-drop-mark-retract/tasks.md
+  s_548151729afa90::t_8c74a7c9691424 1-6
+scripts/test-explore.sh
+  s_548151729afa90::t_b0c223904ac3be 216-217
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cbf5d343e1b7e5546ae997c0f0c477f549c0d11c",
+  "prompts": {},
+  "sessions": {
+    "s_548151729afa90": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a18f7d40-b591-4953-9482-270c78a66eb5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
