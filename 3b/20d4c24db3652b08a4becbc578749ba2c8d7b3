@@ -1,0 +1,25 @@
+openspec/changes/add-http2/design.md
+  s_ce6e3c551dabc7::t_209386f87b6359 45-46
+openspec/changes/add-http2/proposal.md
+  s_ce6e3c551dabc7::t_32298712e652c6 90-92
+openspec/changes/add-http2/specs/http2-client/spec.md
+  s_ce6e3c551dabc7::t_f5c3cf0290cf21 442-448
+openspec/changes/add-http2/tasks.md
+  s_ce6e3c551dabc7::t_9d1f85226d221e 5,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3b20d4c24db3652b08a4becbc578749ba2c8d7b3",
+  "prompts": {},
+  "sessions": {
+    "s_ce6e3c551dabc7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c1a1396d-7095-4d68-872b-9e26e40b7a30",
+        "model": "unknown"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
