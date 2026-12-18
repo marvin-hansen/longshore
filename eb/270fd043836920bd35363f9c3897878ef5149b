@@ -1,0 +1,661 @@
+Cargo.lock
+  s_ce6e3c551dabc7::t_889cc3b7427d6c 848,869,881,898,906,917,928,940,957,980,988-995,1002,1014
+Cargo.toml
+  s_ce6e3c551dabc7::t_ae64e2482a50a4 15,49-51
+crates/longshore-bench/Cargo.toml
+  s_ce6e3c551dabc7::t_d8bff89ff1aa1b 19-21,43-45
+crates/longshore-bench/benches/tcp_coalescing.rs
+  s_ce6e3c551dabc7::t_a54c67caa5987a 20
+crates/longshore-bench/src/bin/echo_uring.rs
+  s_ce6e3c551dabc7::t_874cb1cf271cce 83
+crates/longshore/Cargo.toml
+  s_ce6e3c551dabc7::t_bdc31f91c17d31 31-34,55-56
+crates/longshore/src/lib.rs
+  s_ce6e3c551dabc7::t_bdd8563f20f539 30-31
+crates/longshore/tests/e2e.rs
+  s_ce6e3c551dabc7::t_39e624319ae4b3 32
+crates/longshore/tests/e2e/sealed_suite/mailbox_s3.rs
+  s_ce6e3c551dabc7::t_78a4b213c9a293 15
+crates/longshore/tests/e2e/sealed_suite/posix_net_sealed.rs
+  s_ce6e3c551dabc7::t_aa0d5e4337df86 10
+crates/longshore/tests/e2e/sealed_suite/simdisk_wal_sealed.rs
+  s_ce6e3c551dabc7::t_0ec969e4ef5a54 12
+crates/longshore/tests/e2e/t12_armed_net/f20_completions_t1.rs
+  s_ce6e3c551dabc7::t_924c630f6b6571 20
+crates/longshore/tests/e2e/t12_armed_net/f20_completions_t2.rs
+  s_ce6e3c551dabc7::t_a0878d530c217a 27
+crates/longshore/tests/e2e/t12_armed_net/f21_armed_ops_t1.rs
+  s_ce6e3c551dabc7::t_a2a1248d601ebb 15
+crates/longshore/tests/e2e/t12_armed_net/f21_armed_ops_t2.rs
+  s_ce6e3c551dabc7::t_7bfa2e3a01cbdc 21
+crates/longshore/tests/e2e/t12_file_chains/f12_chains_t2a.rs
+  s_ce6e3c551dabc7::t_7e3dbb3a4c0f5b 103
+crates/longshore/tests/e2e/t12_file_chains/helpers.rs
+  s_ce6e3c551dabc7::t_b3af53c7d71a84 15,37
+crates/longshore/tests/e2e/t12_file_ops/helpers.rs
+  s_ce6e3c551dabc7::t_1f20b795f23926 15,40
+crates/longshore/tests/e2e/t12_limits_engine/f01_limits.rs
+  s_ce6e3c551dabc7::t_5216646979e8e9 14
+crates/longshore/tests/e2e/t12_mailbox_s3/f26_mailbox_sim_t1.rs
+  s_ce6e3c551dabc7::t_c280cb39c94dc9 16
+crates/longshore/tests/e2e/t12_mailbox_s3/f26_mailbox_sim_t2.rs
+  s_ce6e3c551dabc7::t_86327845562fb6 18
+crates/longshore/tests/e2e/t12_pool_fileslots/f09_pool_t2.rs
+  s_ce6e3c551dabc7::t_b0bb3f98b6a369 15
+crates/longshore/tests/e2e/t12_pool_fileslots/helpers.rs
+  s_ce6e3c551dabc7::t_d60f0942a000cd 15,43
+crates/longshore/tests/e2e/t12_s3_portable_uring/f08_uring_submit_all.rs
+  s_ce6e3c551dabc7::t_6418ed84b1bcdd 21,301
+crates/longshore/tests/e2e/t12_s3_portable_uring/f08_uring_submit_all_t2.rs
+  s_ce6e3c551dabc7::t_58fa2b0457a742 20,245
+crates/longshore/tests/e2e/t12_shared_posix/f05_shared_contract.rs
+  s_ce6e3c551dabc7::t_857a36430a21d9 20
+crates/longshore/tests/e2e/t12_shared_posix/f05_shared_contract_t2.rs
+  s_ce6e3c551dabc7::t_a115a3f8fc0bc2 21
+crates/longshore/tests/e2e/t12_sim_contract/f03_sim_parity.rs
+  s_ce6e3c551dabc7::t_49822800e0fd40 11-12
+crates/longshore/tests/e2e/t12_sim_contract/f03_sim_parity_t2.rs
+  s_ce6e3c551dabc7::t_e93e22aeec5a60 11
+crates/longshore/tests/e2e/t12_sim_contract/f04_close_cancel.rs
+  s_ce6e3c551dabc7::t_cb86e04c6ef853 14
+crates/longshore/tests/e2e/t12_sim_disk_durability/f14_durable_t1.rs
+  s_ce6e3c551dabc7::t_8a2b57e32955e9 15
+crates/longshore/tests/e2e/t12_sim_disk_durability/f14_durable_t2.rs
+  s_ce6e3c551dabc7::t_bdc098e06db5e2 14
+crates/longshore/tests/e2e/t12_sim_disk_durability/f15_crash_t1.rs
+  s_ce6e3c551dabc7::t_d9ae610b094a10 14
+crates/longshore/tests/e2e/t12_sim_disk_durability/f15_crash_t2.rs
+  s_ce6e3c551dabc7::t_a0728046885fee 14
+crates/longshore/tests/e2e/t12_sim_disk_durability/helpers.rs
+  s_ce6e3c551dabc7::t_0514bbafb372eb 14
+crates/longshore/tests/e2e/t12_sim_disk_faults/f16_faults_t1a.rs
+  s_ce6e3c551dabc7::t_48ee06683f7417 12
+crates/longshore/tests/e2e/t12_sim_disk_faults/f16_faults_t1b.rs
+  s_ce6e3c551dabc7::t_22318cab0364ba 14
+crates/longshore/tests/e2e/t12_sim_disk_faults/f16_faults_t2.rs
+  s_ce6e3c551dabc7::t_2278ae3c20a4a2 14
+crates/longshore/tests/e2e/t12_sim_disk_faults/f17_wal_t1.rs
+  s_ce6e3c551dabc7::t_ffec3e430251db 15
+crates/longshore/tests/e2e/t12_sim_disk_faults/f17_wal_t2.rs
+  s_ce6e3c551dabc7::t_f50c8cb16fd06a 14
+crates/longshore/tests/e2e/t12_sim_disk_faults/helpers.rs
+  s_ce6e3c551dabc7::t_92d171edcca631 12
+crates/longshore/tests/e2e/t12_sockets_server/f22_sockets_unix_t1.rs
+  s_ce6e3c551dabc7::t_85d7e371f87a22 17
+crates/longshore/tests/e2e/t12_sockets_server/f22_sockets_unix_t2.rs
+  s_ce6e3c551dabc7::t_a1498effca5d77 23
+crates/longshore/tests/e2e/t12_sockets_server/f23_server_shared_t1a.rs
+  s_ce6e3c551dabc7::t_9f8bc43e014ec7 19
+crates/longshore/tests/e2e/t12_sockets_server/f23_server_shared_t1b.rs
+  s_ce6e3c551dabc7::t_1ec33b8b92a4d8 23
+crates/longshore/tests/e2e/t12_sockets_server/f23_server_shared_t2.rs
+  s_ce6e3c551dabc7::t_20d321aa54c74c 21
+crates/longshore/tests/e2e/t12_stream_tls/f18_stream_t1.rs
+  s_ce6e3c551dabc7::t_e4f87d6b3fb0bf 24-25
+crates/longshore/tests/e2e/t12_stream_tls/f18_stream_t2.rs
+  s_ce6e3c551dabc7::t_ae1368caabe29e 36-37
+crates/longshore/tests/e2e/t12_stream_tls/f19_tls_feature.rs
+  s_ce6e3c551dabc7::t_7ef4475e0f4813 26-27
+crates/longshore/tests/e2e/t12_stream_tls/stream_rig.rs
+  s_ce6e3c551dabc7::t_21823ff9f2c8be 18-19
+crates/longshore/tests/e2e/t3_pairwise_io_disk/mod.rs
+  s_ce6e3c551dabc7::t_f5c5a8adc637cd 16
+crates/longshore/tests/e2e/t3_pairwise_io_disk/part1_posix_chains.rs
+  s_ce6e3c551dabc7::t_a08f807cb5523e 16
+crates/longshore/tests/e2e/t3_pairwise_io_disk/part2_cancel_uring.rs
+  s_ce6e3c551dabc7::t_ccf47bbfb9c9a7 17
+crates/longshore/tests/e2e/t3_pairwise_io_disk/part3_parity_crash.rs
+  s_ce6e3c551dabc7::t_52fa0a3a65b4bf 17
+crates/longshore/tests/e2e/t3_pairwise_io_disk/part4_punch_inode.rs
+  s_ce6e3c551dabc7::t_2190257eebd202 15
+crates/longshore/tests/e2e/t3_pairwise_mailbox/part1_posix_sim.rs
+  s_ce6e3c551dabc7::t_a9cba69e92e364 74
+crates/longshore/tests/e2e/t3_pairwise_mailbox/part2_storage_s3.rs
+  s_ce6e3c551dabc7::t_5435933c53b17b 15,19-20,90,166
+crates/longshore/tests/e2e/t3_pairwise_mailbox/part4_mux_unix_wal.rs
+  s_ce6e3c551dabc7::t_e01e7c1d22ed60 13,304,308
+crates/longshore/tests/e2e/t3_pairwise_net_tls/part1_armed_eof.rs
+  s_ce6e3c551dabc7::t_f71b25bb1a6090 255
+crates/longshore/tests/e2e/t3_pairwise_net_tls/part3_stream_plain.rs
+  s_ce6e3c551dabc7::t_8df09b4016a877 17,71-72,119
+crates/longshore/tests/e2e/t3_pairwise_net_tls/part4_faults_replay.rs
+  s_ce6e3c551dabc7::t_46de36ad7e85f0 19-20
+crates/longshore/tests/e2e/t4_apps_network/backpressure_storm.rs
+  s_ce6e3c551dabc7::t_03b8bf4f609a47 15
+crates/longshore/tests/e2e/t4_apps_network/high_concurrency.rs
+  s_ce6e3c551dabc7::t_68ef4e94b5fe71 12
+crates/longshore/tests/e2e/t4_apps_network/parity_runners.rs
+  s_ce6e3c551dabc7::t_846f8be9a99f9e 13
+crates/longshore/tests/e2e/t4_apps_network/plain_no_tls.rs
+  s_ce6e3c551dabc7::t_150d96b5638b29 21-22
+crates/longshore/tests/e2e/t4_apps_network/tls_end_to_end.rs
+  s_ce6e3c551dabc7::t_c1b9972d940d01 15-16
+crates/longshore/tests/e2e/t4_apps_network/unix_ipc_rpc.rs
+  s_ce6e3c551dabc7::t_7441ef58f0d853 17-18
+crates/longshore/tests/e2e/t4_apps_storage/direct_io_punch.rs
+  s_ce6e3c551dabc7::t_6945fd5e23f52a 14
+crates/longshore/tests/e2e/t4_apps_storage/dual_chaos.rs
+  s_ce6e3c551dabc7::t_40cd95cdd4b62a 11
+crates/longshore/tests/e2e/t4_apps_storage/partitioned_disk.rs
+  s_ce6e3c551dabc7::t_5ae0f7acd8dd97 12
+crates/longshore/tests/e2e/t4_apps_storage/partitioned_service.rs
+  s_ce6e3c551dabc7::t_e11743ef0a99cf 13
+crates/longshore/tests/e2e/t4_apps_storage/wal_lifecycle.rs
+  s_ce6e3c551dabc7::t_756bb1ec647d22 17
+crates/longshore/tests/e2e/t4_apps_storage/wal_stack.rs
+  s_ce6e3c551dabc7::t_c971c74aa38173 11
+crates/longshore/tests/e2e/t4_apps_storage/writeback_as_eio.rs
+  s_ce6e3c551dabc7::t_b3c4ab08e59809 14
+crates/longshore_common/Cargo.toml
+  s_ce6e3c551dabc7::t_e04d85b462a70e 3,21-23
+crates/longshore_common/src/lib.rs
+  s_ce6e3c551dabc7::t_2f6f2ba9295800 11-14
+crates/longshore_common/tests/io/engine_adversarial.rs
+  s_ce6e3c551dabc7::t_e682762b87cc85 42,86
+crates/longshore_common/tests/io/engine_adversarial/chains.rs
+  s_ce6e3c551dabc7::t_7517b8f5f0df8d 13,84
+crates/longshore_dns/Cargo.toml
+  s_ce6e3c551dabc7::t_e8ec89c4710630 16-17
+crates/longshore_dns/tests/dns/common/mod.rs
+  s_ce6e3c551dabc7::t_98d247e6a0f996 16
+crates/longshore_explore/Cargo.toml
+  s_ce6e3c551dabc7::t_3d98774354777d 16-18
+crates/longshore_explore/src/replay.rs
+  s_ce6e3c551dabc7::t_f177ac601e62ae 12
+crates/longshore_explore/src/scenario.rs
+  s_ce6e3c551dabc7::t_e0ec87b4c97c96 10,178,210,245-246
+crates/longshore_explore/src/snap.rs
+  s_ce6e3c551dabc7::t_1f4e4651a92368 44
+crates/longshore_explore/src/snap/audit.rs
+  s_ce6e3c551dabc7::t_cdaaaf4ccf6072 16-17
+crates/longshore_explore/src/snap/walk.rs
+  s_ce6e3c551dabc7::t_e3af729a8c6e9d 17
+crates/longshore_file/Cargo.toml
+  s_ce6e3c551dabc7::t_12685fac67cb8b 18-19
+crates/longshore_file/tests/alloc/main.rs
+  s_ce6e3c551dabc7::t_5485b740d9fefe 24
+crates/longshore_file/tests/alloc/run.rs
+  s_ce6e3c551dabc7::t_6d23804ace3b4b 12
+crates/longshore_file/tests/contract/faults.rs
+  s_ce6e3c551dabc7::t_79cd867817e3fa 15
+crates/longshore_file/tests/contract/power.rs
+  s_ce6e3c551dabc7::t_176e81f961e711 14,134
+crates/longshore_file/tests/contract/resumes.rs
+  s_ce6e3c551dabc7::t_c6f8663e74e829 16
+crates/longshore_file/tests/contract/ring.rs
+  s_ce6e3c551dabc7::t_1ca4784041f129 16
+crates/longshore_file/tests/contract/sim.rs
+  s_ce6e3c551dabc7::t_c36b7877dfa6cb 12
+crates/longshore_file/tests/model/explored.rs
+  s_ce6e3c551dabc7::t_28c693618ad414 23
+crates/longshore_file/tests/model/explored/tests.rs
+  s_ce6e3c551dabc7::t_2c50fc4cdcc31f 17
+crates/longshore_file/tests/model/main.rs
+  s_ce6e3c551dabc7::t_ac7bdd3ab6604a 63
+crates/longshore_file/tests/model/run.rs
+  s_ce6e3c551dabc7::t_fd312f53c6b8a7 17-19,337
+crates/longshore_file/tests/model/world.rs
+  s_ce6e3c551dabc7::t_6e8829be3d9b9c 11-12
+crates/longshore_file/tests/props/main.rs
+  s_ce6e3c551dabc7::t_1f838ef4720229 26
+crates/longshore_file/tests/props/transfers.rs
+  s_ce6e3c551dabc7::t_923ab612af0ff0 18
+crates/longshore_file/tests/units/bounds.rs
+  s_ce6e3c551dabc7::t_8e3656e560cbaa 12
+crates/longshore_file/tests/units/chains.rs
+  s_ce6e3c551dabc7::t_0893a0851058c3 15
+crates/longshore_file/tests/units/faults.rs
+  s_ce6e3c551dabc7::t_aae4350a035430 14
+crates/longshore_file/tests/units/poisoned.rs
+  s_ce6e3c551dabc7::t_5908227a2fd377 13
+crates/longshore_file/tests/units/record.rs
+  s_ce6e3c551dabc7::t_2f1029f3ae4da7 11
+crates/longshore_file/tests/units/review.rs
+  s_ce6e3c551dabc7::t_168aa027ea1327 13
+crates/longshore_file/tests/units/rig.rs
+  s_ce6e3c551dabc7::t_bbbf09111086b6 12
+crates/longshore_file/tests/units/spy.rs
+  s_ce6e3c551dabc7::t_f7ab58aa1abf49 15
+crates/longshore_http_client/Cargo.toml
+  s_ce6e3c551dabc7::t_02326d747c62bf 36-37
+crates/longshore_http_client/tests/http/common/mod.rs
+  s_ce6e3c551dabc7::t_db4990fbe2c258 16
+crates/longshore_http_client/tests/http/explore.rs
+  s_ce6e3c551dabc7::t_9c499a1d3f76f3 28
+crates/longshore_http_client/tests/http/explore/pool.rs
+  s_ce6e3c551dabc7::t_3a1f5d264ff575 15-16
+crates/longshore_http_client/tests/http/https.rs
+  s_ce6e3c551dabc7::t_15d40efd59443f 17
+crates/longshore_mailbox/Cargo.toml
+  s_ce6e3c551dabc7::t_bc61f23d59d01a 22-23
+crates/longshore_mailbox/tests/mailbox/alloc.rs
+  s_ce6e3c551dabc7::t_6c7894a0172db7 19
+crates/longshore_mailbox/tests/mailbox/explore/world.rs
+  s_ce6e3c551dabc7::t_d58ea484093399 24
+crates/longshore_mailbox/tests/mailbox/queue.rs
+  s_ce6e3c551dabc7::t_788d5f8b057942 16
+crates/longshore_mailbox/tests/mailbox/queue/adversarial.rs
+  s_ce6e3c551dabc7::t_e8b75fe0ba857e 13
+crates/longshore_mailbox/tests/mailbox/sim.rs
+  s_ce6e3c551dabc7::t_e5568a50e98c60 14
+crates/longshore_s3/Cargo.toml
+  s_ce6e3c551dabc7::t_fe3ea9431c78f6 57-58
+crates/longshore_s3/tests/store/common/mod.rs
+  s_ce6e3c551dabc7::t_498fec11c708ce 20
+crates/longshore_s3/tests/store/creds_sim.rs
+  s_ce6e3c551dabc7::t_fe3b1656365d4c 15
+crates/longshore_s3/tests/store/creds_validate_sim.rs
+  s_ce6e3c551dabc7::t_d7a7d192471e24 14
+crates/longshore_s3/tests/store/creds_world.rs
+  s_ce6e3c551dabc7::t_88cd4c5a2eb7b6 15
+crates/longshore_s3/tests/store/gcs_world.rs
+  s_ce6e3c551dabc7::t_4ef238b65537bd 17
+crates/longshore_s3/tests/store/no_address_sim.rs
+  s_ce6e3c551dabc7::t_9976d63d7a86c1 14
+crates/longshore_s3/tests/store/s3_explore/ended.rs
+  s_ce6e3c551dabc7::t_37574aed269de0 13
+crates/longshore_s3/tests/store/s3_explore/multipart.rs
+  s_ce6e3c551dabc7::t_a840be532a47fe 30-31
+crates/longshore_s3/tests/store/s3_explore/multipart_tests.rs
+  s_ce6e3c551dabc7::t_24eab8fe988ea0 14
+crates/longshore_s3/tests/store/s3_explore/object_lock.rs
+  s_ce6e3c551dabc7::t_25f522cdd69fd2 30-31
+crates/longshore_s3/tests/store/s3_explore/object_lock_tests.rs
+  s_ce6e3c551dabc7::t_cfe23a0ab9825d 13,41
+crates/longshore_s3/tests/store/s3_explore/scenario.rs
+  s_ce6e3c551dabc7::t_71e1cf85fac982 33-34
+crates/longshore_s3/tests/store/s3_explore/setup.rs
+  s_ce6e3c551dabc7::t_8dd6c48d921036 18-19
+crates/longshore_s3/tests/store/s3_explore/tests.rs
+  s_ce6e3c551dabc7::t_74fac4c9749cdf 15
+crates/longshore_s3_cache/Cargo.toml
+  s_ce6e3c551dabc7::t_9d332d9928e4b7 69-70
+crates/longshore_s3_cache/src/keys/reread_tests.rs
+  s_ce6e3c551dabc7::t_a1bbc34615daeb 11
+crates/longshore_s3_cache/src/store/check_disk_tests.rs
+  s_ce6e3c551dabc7::t_950377c0c2a076 17
+crates/longshore_s3_cache/src/store/rewrite_tests.rs
+  s_ce6e3c551dabc7::t_8d80dcb99dcc81 17
+crates/longshore_s3_cache/tests/alloc/confirm.rs
+  s_ce6e3c551dabc7::t_489e31aa125fcd 17
+crates/longshore_s3_cache/tests/alloc/fills.rs
+  s_ce6e3c551dabc7::t_665822913a87e9 16
+crates/longshore_s3_cache/tests/alloc/keys.rs
+  s_ce6e3c551dabc7::t_0a0af04b12242f 16
+crates/longshore_s3_cache/tests/alloc/main.rs
+  s_ce6e3c551dabc7::t_82a8a20757c79d 14
+crates/longshore_s3_cache/tests/alloc/reads.rs
+  s_ce6e3c551dabc7::t_49d73d75029290 14
+crates/longshore_s3_cache/tests/alloc/store.rs
+  s_ce6e3c551dabc7::t_d046d63bf848dd 11,66
+crates/longshore_s3_cache/tests/alloc/writes.rs
+  s_ce6e3c551dabc7::t_59090e9e23cc19 15
+crates/longshore_s3_cache/tests/common/equiv/mod.rs
+  s_ce6e3c551dabc7::t_c68e2be16b35e8 62
+crates/longshore_s3_cache/tests/common/equiv/world.rs
+  s_ce6e3c551dabc7::t_08376a9798d39c 34
+crates/longshore_s3_cache/tests/common/front.rs
+  s_ce6e3c551dabc7::t_b6e3b5eeac05ba 33
+crates/longshore_s3_cache/tests/common/origin.rs
+  s_ce6e3c551dabc7::t_ec1c2940087823 38
+crates/longshore_s3_cache/tests/common/rig.rs
+  s_ce6e3c551dabc7::t_019d7fccfb7cea 23-24
+crates/longshore_s3_cache/tests/explore/cluster.rs
+  s_ce6e3c551dabc7::t_8c60f9394894cd 27-28
+crates/longshore_s3_cache/tests/explore/fills.rs
+  s_ce6e3c551dabc7::t_da137d1a650d85 23-24
+crates/longshore_s3_cache/tests/explore/fills_world.rs
+  s_ce6e3c551dabc7::t_963da2c41b74a3 19-20
+crates/longshore_s3_cache/tests/explore/main.rs
+  s_ce6e3c551dabc7::t_78e8ed43a9f7ae 95
+crates/longshore_s3_cache/tests/explore/modes.rs
+  s_ce6e3c551dabc7::t_79e504a6f34096 30
+crates/longshore_s3_cache/tests/explore/modes_drive.rs
+  s_ce6e3c551dabc7::t_da77d52b883930 26-27
+crates/longshore_s3_cache/tests/explore/serving.rs
+  s_ce6e3c551dabc7::t_ec7f749821dfa3 14-15
+crates/longshore_s3_cache/tests/explore/serving_close.rs
+  s_ce6e3c551dabc7::t_1a641310e4cd00 25-26,210
+crates/longshore_s3_cache/tests/explore/serving_drive.rs
+  s_ce6e3c551dabc7::t_27e7005f8349e7 14
+crates/longshore_s3_cache/tests/explore/serving_evict.rs
+  s_ce6e3c551dabc7::t_07f4594896c4ab 24-25,205
+crates/longshore_s3_cache/tests/explore/serving_io.rs
+  s_ce6e3c551dabc7::t_618d19ec4754ae 16
+crates/longshore_s3_cache/tests/explore/serving_refuse.rs
+  s_ce6e3c551dabc7::t_239380bc3939d5 27-28,262
+crates/longshore_s3_cache/tests/explore/serving_world.rs
+  s_ce6e3c551dabc7::t_e7b163c635de93 32-33
+crates/longshore_s3_cache/tests/explore/stage.rs
+  s_ce6e3c551dabc7::t_8ced6cbbb65119 17-18
+crates/longshore_s3_cache/tests/explore/stops.rs
+  s_ce6e3c551dabc7::t_b12d329d565b63 22
+crates/longshore_s3_cache/tests/explore/stops_world.rs
+  s_ce6e3c551dabc7::t_6b17e66c67689a 12-13
+crates/longshore_s3_cache/tests/explore/tiers.rs
+  s_ce6e3c551dabc7::t_53ae5d3440b63a 22-23
+crates/longshore_s3_cache/tests/fill/campaign.rs
+  s_ce6e3c551dabc7::t_71e391a9814366 23
+crates/longshore_s3_cache/tests/fill/confirm_failing.rs
+  s_ce6e3c551dabc7::t_8a7168d265808b 21
+crates/longshore_s3_cache/tests/fill/drive.rs
+  s_ce6e3c551dabc7::t_c00c0be9a68376 15
+crates/longshore_s3_cache/tests/fill/origin_checks.rs
+  s_ce6e3c551dabc7::t_187e6f9fa8a44a 19
+crates/longshore_s3_cache/tests/fill/origins.rs
+  s_ce6e3c551dabc7::t_b7ec73a2350340 18
+crates/longshore_s3_cache/tests/fill/paths_faulty.rs
+  s_ce6e3c551dabc7::t_c308da1b8c56a1 19
+crates/longshore_s3_cache/tests/fill/paths_objects.rs
+  s_ce6e3c551dabc7::t_930d6a159a6483 16
+crates/longshore_s3_cache/tests/sim/asking.rs
+  s_ce6e3c551dabc7::t_6a5080602bcbb3 16
+crates/longshore_s3_cache/tests/sim/checked.rs
+  s_ce6e3c551dabc7::t_49f7da8ae25cc8 12
+crates/longshore_s3_cache/tests/sim/cluster.rs
+  s_ce6e3c551dabc7::t_3909195f60ce7d 15
+crates/longshore_s3_cache/tests/sim/cluster_world.rs
+  s_ce6e3c551dabc7::t_5687e767696335 14
+crates/longshore_s3_cache/tests/sim/equiv.rs
+  s_ce6e3c551dabc7::t_12403b82ddd823 14
+crates/longshore_s3_cache/tests/sim/exchanges.rs
+  s_ce6e3c551dabc7::t_1d3d01d8840d7f 12
+crates/longshore_s3_cache/tests/sim/faults.rs
+  s_ce6e3c551dabc7::t_95802c0e6e9532 13
+crates/longshore_s3_cache/tests/sim/hops.rs
+  s_ce6e3c551dabc7::t_a7a0065bcb68ce 168,200,238
+crates/longshore_s3_cache/tests/sim/meeting.rs
+  s_ce6e3c551dabc7::t_b6680c1b5e62b1 19
+crates/longshore_s3_cache/tests/sim/named.rs
+  s_ce6e3c551dabc7::t_f6687408d764a0 17
+crates/longshore_s3_cache/tests/sim/pieces.rs
+  s_ce6e3c551dabc7::t_268095df7680b7 13
+crates/longshore_s3_cache/tests/sim/shared.rs
+  s_ce6e3c551dabc7::t_642bc4b131f1a1 21
+crates/longshore_s3_cache/tests/sim/signed.rs
+  s_ce6e3c551dabc7::t_d28dddb7ef8d5d 15
+crates/longshore_s3_cache/tests/sim/stop.rs
+  s_ce6e3c551dabc7::t_61c17462c2adfa 13
+crates/longshore_s3_cache/tests/sim/stream.rs
+  s_ce6e3c551dabc7::t_75dc86d8b6f4f4 13
+crates/longshore_s3_cache/tests/sim/world.rs
+  s_ce6e3c551dabc7::t_318855b5dd57ae 27
+crates/longshore_s3_cache/tests/store/counting.rs
+  s_ce6e3c551dabc7::t_250758ccaf39ec 14
+crates/longshore_s3_cache/tests/store/cycles.rs
+  s_ce6e3c551dabc7::t_5a4a875a05946a 18
+crates/longshore_s3_cache/tests/store/deck.rs
+  s_ce6e3c551dabc7::t_e22edf3142be2a 18
+crates/longshore_s3_cache/tests/store/demoting.rs
+  s_ce6e3c551dabc7::t_776e6749c851ae 14
+crates/longshore_s3_cache/tests/store/drives.rs
+  s_ce6e3c551dabc7::t_20dd64a79349d2 15
+crates/longshore_s3_cache/tests/store/lives.rs
+  s_ce6e3c551dabc7::t_cfd03b61b6850e 24
+crates/longshore_s3_cache/tests/store/loaded.rs
+  s_ce6e3c551dabc7::t_a1e17a3a8678d9 15
+crates/longshore_s3_cache/tests/store/marked.rs
+  s_ce6e3c551dabc7::t_860dbfbd826e3e 18
+crates/longshore_s3_cache/tests/store/opening.rs
+  s_ce6e3c551dabc7::t_a29dc98e0ba10e 16
+crates/longshore_s3_cache/tests/store/points.rs
+  s_ce6e3c551dabc7::t_e33fe7b50be384 16
+crates/longshore_s3_cache/tests/store/reading.rs
+  s_ce6e3c551dabc7::t_1921eda90936d7 15
+crates/longshore_s3_cache/tests/store/rewriting.rs
+  s_ce6e3c551dabc7::t_d2b32f58e88290 17
+crates/longshore_s3_cache/tests/store/starting.rs
+  s_ce6e3c551dabc7::t_6be6379d40ccb1 21,129
+crates/longshore_s3_cache/tests/store/stopping.rs
+  s_ce6e3c551dabc7::t_00caee35ccfcba 14
+crates/longshore_s3_cache/tests/tls/failing.rs
+  s_ce6e3c551dabc7::t_da9c6abf10ed8a 18
+crates/longshore_s3_cache/tests/tls/stage.rs
+  s_ce6e3c551dabc7::t_0678172329c2e0 24
+crates/longshore_sim/Cargo.toml
+  s_ce6e3c551dabc7::t_6597eab0688d40 1-105
+crates/longshore_sim/README.md
+  s_ce6e3c551dabc7::t_b0a1cb8143a2f1 1-29
+crates/longshore_sim/src/choose.rs
+  s_ce6e3c551dabc7::t_6a4f3af6fcd453 15
+crates/longshore_sim/src/choose/traits.rs
+  s_ce6e3c551dabc7::t_0baaf7449f0217 10
+crates/longshore_sim/src/lib.rs
+  s_ce6e3c551dabc7::t_3269e1de5246dd 6,8,12-13
+crates/longshore_sim/src/packet/link.rs
+  s_ce6e3c551dabc7::t_e321a47ef869c4 9-20,125,151
+crates/longshore_sim/src/scenario.rs
+  s_ce6e3c551dabc7::t_aa93c6a72131d1 8
+crates/longshore_sim/src/simio.rs
+  s_ce6e3c551dabc7::t_a123276068a80f 6,8-10,29,31,121,130,132,155,188,193,204,211-212,332,388
+crates/longshore_sim/src/simio/area.rs
+  s_ce6e3c551dabc7::t_f05d5620210c1c 23,26,29,66,83-84,226,244,258,262,302-303,316,328,330,337,344
+crates/longshore_sim/src/simio/area_digest.rs
+  s_ce6e3c551dabc7::t_a39fdaf6237c73 10
+crates/longshore_sim/src/simio/digest.rs
+  s_ce6e3c551dabc7::t_afcb0c7f5ec54d 7,12
+crates/longshore_sim/src/simio/disk.rs
+  s_ce6e3c551dabc7::t_79f641b22153a8 27,61,119,163,236,258
+crates/longshore_sim/src/simio/disk_api.rs
+  s_ce6e3c551dabc7::t_74dbb5fb8d64b3 12,17
+crates/longshore_sim/src/simio/disk_attempt.rs
+  s_ce6e3c551dabc7::t_671e4d968216dc 10-12,47,235
+crates/longshore_sim/src/simio/disk_digest.rs
+  s_ce6e3c551dabc7::t_e9bf370667f693 25
+crates/longshore_sim/src/simio/disk_dirs.rs
+  s_ce6e3c551dabc7::t_18d2f70b041738 345
+crates/longshore_sim/src/simio/disk_faults.rs
+  s_ce6e3c551dabc7::t_91f57bfd25263d 11-12
+crates/longshore_sim/src/simio/disk_faults_rates.rs
+  s_ce6e3c551dabc7::t_68f2a1bcfb5260 141
+crates/longshore_sim/src/simio/disk_log.rs
+  s_ce6e3c551dabc7::t_aaf7b6b07a60c0 9
+crates/longshore_sim/src/simio/disk_log_read.rs
+  s_ce6e3c551dabc7::t_a0ed187af08220 12,168
+crates/longshore_sim/src/simio/disk_ns.rs
+  s_ce6e3c551dabc7::t_a7982ac347c355 11
+crates/longshore_sim/src/simio/disk_ops.rs
+  s_ce6e3c551dabc7::t_97ec4c98ca4174 11-16,28,35,123,184,191,235,242
+crates/longshore_sim/src/simio/disk_paths.rs
+  s_ce6e3c551dabc7::t_a5df44f7b51f65 11,14,141,168,188,193,197,200,205,215,229
+crates/longshore_sim/src/simio/disk_types.rs
+  s_ce6e3c551dabc7::t_50b694af964d1f 9,155,161,167,174,179,187-190,193-197
+crates/longshore_sim/src/simio/disk_write.rs
+  s_ce6e3c551dabc7::t_f30dd4f733d5df 12-15,80,87,100
+crates/longshore_sim/src/simio/ops.rs
+  s_ce6e3c551dabc7::t_b0b9d605a396d3 65,96-98,171
+crates/longshore_sim/src/simio/ops_armed.rs
+  s_ce6e3c551dabc7::t_a6df525317c842 12,20,23,44,63,81,90-91,105,109,117
+crates/longshore_sim/src/simio/ops_net.rs
+  s_ce6e3c551dabc7::t_c8ff39de160a43 13,19,23,30,34,71,82,85,91,102,107-108,121,125,139,168,179,222,236,256,280-286,288,308,310-311
+crates/longshore_sim/src/simio/packets.rs
+  s_ce6e3c551dabc7::t_cbfefa84ef335b 29,50,174
+crates/longshore_sim/src/simio/sim_io.rs
+  s_ce6e3c551dabc7::t_096e74e010ee2c 1-71
+crates/longshore_sim/src/simio/sim_io/handed_on.rs
+  s_ce6e3c551dabc7::t_fbb07a1dffb924 1-134
+crates/longshore_sim/src/simio/world.rs
+  s_ce6e3c551dabc7::t_bcd51701380154 25,29,37,44,48,51,55,60,83,94,165,237,243-244
+crates/longshore_sim/tests/armed_faults.rs
+  s_ce6e3c551dabc7::t_8676e213977acc 12
+crates/longshore_sim/tests/armed_faults/rig.rs
+  s_ce6e3c551dabc7::t_98c586e87cc513 10
+crates/longshore_sim/tests/chains.rs
+  s_ce6e3c551dabc7::t_28458e20828aba 11
+crates/longshore_sim/tests/choose.rs
+  s_ce6e3c551dabc7::t_1a755ba70ef63f 12-15
+crates/longshore_sim/tests/contract.rs
+  s_ce6e3c551dabc7::t_d2c3b60de41d11 9
+crates/longshore_sim/tests/digest.rs
+  s_ce6e3c551dabc7::t_11b6d66531df3a 12-13
+crates/longshore_sim/tests/disk.rs
+  s_ce6e3c551dabc7::t_4fe38caf8b0529 13
+crates/longshore_sim/tests/disk/adversarial.rs
+  s_ce6e3c551dabc7::t_bbda3da278bbba 14
+crates/longshore_sim/tests/disk/adversarial_faults.rs
+  s_ce6e3c551dabc7::t_e9d45d6cddeb90 17
+crates/longshore_sim/tests/disk/dirs.rs
+  s_ce6e3c551dabc7::t_0519745b9a06f7 15
+crates/longshore_sim/tests/disk/dirs_causal_order.rs
+  s_ce6e3c551dabc7::t_5d0bb57abf5e08 16
+crates/longshore_sim/tests/disk/dirs_enametoolong.rs
+  s_ce6e3c551dabc7::t_dc0f5a806531bc 18
+crates/longshore_sim/tests/disk/dirs_overflow.rs
+  s_ce6e3c551dabc7::t_a452e78bba811f 16
+crates/longshore_sim/tests/disk/dirs_reclaim.rs
+  s_ce6e3c551dabc7::t_d7792b4c8bf076 19
+crates/longshore_sim/tests/disk/dirs_sync_fail.rs
+  s_ce6e3c551dabc7::t_ee04d83407f80a 18
+crates/longshore_sim/tests/disk/dsync.rs
+  s_ce6e3c551dabc7::t_61fbd8bc186b1b 13
+crates/longshore_sim/tests/disk/faults.rs
+  s_ce6e3c551dabc7::t_a1c54a411e4822 14
+crates/longshore_sim/tests/disk/faults_placed.rs
+  s_ce6e3c551dabc7::t_6a5f574f8df885 13
+crates/longshore_sim/tests/disk/faults_review.rs
+  s_ce6e3c551dabc7::t_1cf150d820a7ad 15
+crates/longshore_sim/tests/disk/faults_sync.rs
+  s_ce6e3c551dabc7::t_f67c25579078cf 15,17
+crates/longshore_sim/tests/disk/power_loss.rs
+  s_ce6e3c551dabc7::t_68945c87a313ee 12
+crates/longshore_sim/tests/disk/power_loss_settle.rs
+  s_ce6e3c551dabc7::t_e90595b2d72011 13
+crates/longshore_sim/tests/echo.rs
+  s_ce6e3c551dabc7::t_86b6dacd25ea97 11-12
+crates/longshore_sim/tests/echo/slots.rs
+  s_ce6e3c551dabc7::t_09970a64922b2b 11
+crates/longshore_sim/tests/explore.rs
+  s_ce6e3c551dabc7::t_b7e637104e6ade 27
+crates/longshore_sim/tests/faults.rs
+  s_ce6e3c551dabc7::t_83d870c24bcd77 12-13,86
+crates/longshore_sim/tests/files.rs
+  s_ce6e3c551dabc7::t_13021526f60eb8 11
+crates/longshore_sim/tests/packet.rs
+  s_ce6e3c551dabc7::t_2370d35ed7d23a 13
+crates/longshore_sim/tests/packet/random.rs
+  s_ce6e3c551dabc7::t_9dcb6124b7279f 13-14
+crates/longshore_sim/tests/packets.rs
+  s_ce6e3c551dabc7::t_8b476b67d33ad8 11
+crates/longshore_sim/tests/recv_zc.rs
+  s_ce6e3c551dabc7::t_104306ec0274a3 14
+crates/longshore_sim/tests/reorder.rs
+  s_ce6e3c551dabc7::t_cbea035e0e95fb 11
+crates/longshore_sim/tests/send_zc.rs
+  s_ce6e3c551dabc7::t_fa67e96421ef2e 13
+crates/longshore_sim/tests/sockets.rs
+  s_ce6e3c551dabc7::t_afa8f58e4b7398 13
+crates/longshore_sim/tests/storage.rs
+  s_ce6e3c551dabc7::t_8629af0b698a2f 17
+crates/longshore_sim/tests/storage/all_ops.rs
+  s_ce6e3c551dabc7::t_ec15106ae70375 11
+crates/longshore_sim/tests/storage/durability.rs
+  s_ce6e3c551dabc7::t_145e64ae2c2551 11
+crates/longshore_sim/tests/storage/faults.rs
+  s_ce6e3c551dabc7::t_d116424bc04fa4 11
+crates/longshore_sim/tests/storage/paths.rs
+  s_ce6e3c551dabc7::t_f8ee68e401f625 13
+crates/longshore_sim/tests/storage/rates.rs
+  s_ce6e3c551dabc7::t_3139c62b647a06 11
+crates/longshore_sim/tests/traces.rs
+  s_ce6e3c551dabc7::t_da12bea16416b3 12
+crates/longshore_sim/tests/wal.rs
+  s_ce6e3c551dabc7::t_dd87ee5ddbb3c4 13
+crates/longshore_sim/tests/wal/recover.rs
+  s_ce6e3c551dabc7::t_85e58377921631 11
+crates/longshore_sim/tests/wal/suite.rs
+  s_ce6e3c551dabc7::t_81a38a98826c76 13
+crates/longshore_sim/tests/write_spans.rs
+  s_ce6e3c551dabc7::t_f7c07bb13908c3 15
+crates/longshore_sim/tests/write_spans/faults.rs
+  s_ce6e3c551dabc7::t_d28198154982b3 13
+crates/longshore_stream/Cargo.toml
+  s_ce6e3c551dabc7::t_1c384d2e2ac39e 40-41,57
+crates/longshore_stream/tests/stream/plain.rs
+  s_ce6e3c551dabc7::t_16cd12ed856f98 10
+crates/longshore_stream/tests/stream/ring.rs
+  s_ce6e3c551dabc7::t_73ec99fbc7c942 11
+crates/longshore_stream/tests/stream/tls.rs
+  s_ce6e3c551dabc7::t_d342838f5ab02c 11
+crates/longshore_stream/tests/stream/tls/adversarial.rs
+  s_ce6e3c551dabc7::t_2eb0aa2076ec16 13
+crates/longshore_stream/tests/stream/tls/adversarial_records.rs
+  s_ce6e3c551dabc7::t_46906d37ee1c7c 16
+crates/longshore_stream/tests/stream/tls/key_update.rs
+  s_ce6e3c551dabc7::t_32364ea963191f 16
+crates/longshore_stream/tests/stream/tls/key_update_framing.rs
+  s_ce6e3c551dabc7::t_4598be851e9b5d 14
+crates/longshore_stream/tests/stream/tls_explore/key_update.rs
+  s_ce6e3c551dabc7::t_402260d4094d81 17-18
+crates/longshore_stream/tests/stream/tls_explore/scenario.rs
+  s_ce6e3c551dabc7::t_149211ee6b604e 19-20
+crates/longshore_stream/tests/stream/tls_explore/tests.rs
+  s_ce6e3c551dabc7::t_c719f22891d012 15
+crates/longshore_stream/tests/stream/tls_explore/world.rs
+  s_ce6e3c551dabc7::t_fb6a9cca0cfdee 12-13
+crates/longshore_tcp/Cargo.toml
+  s_ce6e3c551dabc7::t_eacc398f185f6e 38-39
+crates/longshore_tcp/tests/tcp/backends.rs
+  s_ce6e3c551dabc7::t_9ce713c97e993c 11
+crates/longshore_tcp/tests/tcp/conformance.rs
+  s_ce6e3c551dabc7::t_84230111c868a3 11
+crates/longshore_tcp/tests/tcp/model/drive.rs
+  s_ce6e3c551dabc7::t_d4433a83a060c9 13
+crates/longshore_tcp/tests/tcp/model/explored.rs
+  s_ce6e3c551dabc7::t_765f9e9cfc15f4 26
+crates/longshore_tcp/tests/tcp/model/explored/tests.rs
+  s_ce6e3c551dabc7::t_bc3d0bb9f834cb 15
+crates/longshore_tcp/tests/tcp/model/world.rs
+  s_ce6e3c551dabc7::t_85e43080adcc83 10,167
+crates/longshore_tcp/tests/tcp/net.rs
+  s_ce6e3c551dabc7::t_eb33e54a537c1e 10
+crates/longshore_tcp/tests/tcp/net/ending.rs
+  s_ce6e3c551dabc7::t_6f21976c3f133d 11
+crates/longshore_tcp/tests/tcp/net/exhaustion.rs
+  s_ce6e3c551dabc7::t_3216c0a2c10bc9 26
+crates/longshore_tcp/tests/tcp/net/half_close.rs
+  s_ce6e3c551dabc7::t_fd91e3e78a6268 12
+crates/longshore_tcp/tests/tcp/net/listening.rs
+  s_ce6e3c551dabc7::t_844961dd32709e 12
+crates/longshore_tcp/tests/tcp/net/paged_disk.rs
+  s_ce6e3c551dabc7::t_d960e1778f7a4b 15
+crates/longshore_tcp/tests/tcp/props.rs
+  s_ce6e3c551dabc7::t_24d78d7e651891 15
+crates/longshore_tcp/tests/tcp/storage.rs
+  s_ce6e3c551dabc7::t_3d894cbf3a2cba 13
+crates/longshore_tcp/tests/tcp/storage/disk.rs
+  s_ce6e3c551dabc7::t_bad6f9ef366f58 12
+crates/longshore_tcp/tests/tcp/storage/durable.rs
+  s_ce6e3c551dabc7::t_39aad3e99cd7cb 20
+crates/longshore_tcp/tests/tcp/tls.rs
+  s_ce6e3c551dabc7::t_7f3dcef819c780 15
+crates/longshore_tcp/tests/tcp/tls/memory.rs
+  s_ce6e3c551dabc7::t_2f9d3586824903 10
+fuzz/Cargo.lock
+  s_ce6e3c551dabc7::t_efe913bb3c3534 261,335-341
+fuzz/Cargo.toml
+  s_ce6e3c551dabc7::t_0ce54de3cb5387 7,38-39
+fuzz/fuzz_targets/cache_client.rs
+  s_ce6e3c551dabc7::t_73cbb9938cadfb 20
+fuzz/fuzz_targets/cache_equiv.rs
+  s_ce6e3c551dabc7::t_820deb4bb83f51 25
+fuzz/fuzz_targets/http_server.rs
+  s_ce6e3c551dabc7::t_18024da2963d35 31
+openspec/changes/remove-sim-feature/tasks.md
+  s_ce6e3c551dabc7::t_6a83c0a2258fcd 12-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "eb270fd043836920bd35363f9c3897878ef5149b",
+  "prompts": {},
+  "sessions": {
+    "s_ce6e3c551dabc7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c1a1396d-7095-4d68-872b-9e26e40b7a30",
+        "model": "unknown"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
