@@ -1,0 +1,23 @@
+openspec/changes/add-http2/design.md
+  s_ce6e3c551dabc7::t_653d3276c94658 914-915
+openspec/changes/add-http2/proposal.md
+  s_ce6e3c551dabc7::t_33c036dce00a33 107
+openspec/changes/add-s3-object-lock/design.md
+  s_ce6e3c551dabc7::t_27b22f1e497d67 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d6472d87ed6add1348013c50a78c3c3915d8bfd5",
+  "prompts": {},
+  "sessions": {
+    "s_ce6e3c551dabc7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c1a1396d-7095-4d68-872b-9e26e40b7a30",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
