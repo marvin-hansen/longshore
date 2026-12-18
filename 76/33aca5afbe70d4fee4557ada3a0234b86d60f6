@@ -1,0 +1,19 @@
+NOTICE
+  s_f7ac94bbfbeeb8::t_22b39877c68f83 4-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7633aca5afbe70d4fee4557ada3a0234b86d60f6",
+  "prompts": {},
+  "sessions": {
+    "s_f7ac94bbfbeeb8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "13ce9d92-45b6-417d-afe2-0e6a83889beb",
+        "model": "unknown"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
