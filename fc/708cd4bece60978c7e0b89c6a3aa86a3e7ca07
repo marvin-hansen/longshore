@@ -1,0 +1,23 @@
+crates/longshore_explore/src/replay.rs
+  s_ce6e3c551dabc7::t_e3713b43026a5e 80,83-102
+crates/longshore_explore/src/snap.rs
+  s_ce6e3c551dabc7::t_8fb05eb25590fc 39,358-363
+crates/longshore_sim/tests/explore.rs
+  s_ce6e3c551dabc7::t_117504f434abbe 342-349
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fc708cd4bece60978c7e0b89c6a3aa86a3e7ca07",
+  "prompts": {},
+  "sessions": {
+    "s_ce6e3c551dabc7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c1a1396d-7095-4d68-872b-9e26e40b7a30",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
