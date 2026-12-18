@@ -1,0 +1,27 @@
+openspec/changes/generate-tcp-deadlines/proposal.md
+  s_ce6e3c551dabc7::t_0d205a179f68fa 1-52
+openspec/changes/generate-tcp-deadlines/tasks.md
+  s_ce6e3c551dabc7::t_ed9bd4e4c271c0 1-43
+openspec/changes/generate-tcp-deadlines/design.md
+  s_ce6e3c551dabc7::t_f0172f93840b5f 1-122
+openspec/changes/generate-tcp-deadlines/.openspec.yaml
+  s_ce6e3c551dabc7::t_e293e1c24d579c 1-2
+openspec/changes/generate-tcp-deadlines/specs/generated-components/spec.md
+  s_ce6e3c551dabc7::t_db1817645754e6 1-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c082ac4ed861ffe56646669ed403a01e10e7169a",
+  "prompts": {},
+  "sessions": {
+    "s_ce6e3c551dabc7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c1a1396d-7095-4d68-872b-9e26e40b7a30",
+        "model": "unknown"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
