@@ -1,0 +1,21 @@
+crates/longshore_tls/src/seeded.rs
+  s_ce6e3c551dabc7::t_e6642ca9424a1e 42-48
+crates/longshore_tls/tests/tls/seeded.rs
+  s_ce6e3c551dabc7::t_74275e935c5eba 12,62-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7f6893dc698c9fbd9cd8e8528a8e7731a0dfba92",
+  "prompts": {},
+  "sessions": {
+    "s_ce6e3c551dabc7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c1a1396d-7095-4d68-872b-9e26e40b7a30",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
