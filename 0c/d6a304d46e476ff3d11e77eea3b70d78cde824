@@ -1,0 +1,21 @@
+Cargo.lock
+  s_ce6e3c551dabc7::t_2fa52d744fb77f 1670,1675
+fuzz/Cargo.lock
+  s_ce6e3c551dabc7::t_d387dfc2de9ac1 809
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0cd6a304d46e476ff3d11e77eea3b70d78cde824",
+  "prompts": {},
+  "sessions": {
+    "s_ce6e3c551dabc7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c1a1396d-7095-4d68-872b-9e26e40b7a30",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
