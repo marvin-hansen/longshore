@@ -1,0 +1,31 @@
+openspec/changes/remove-sim-feature/comparison.md
+  s_ce6e3c551dabc7::t_69226399c00f1e 93-158
+openspec/changes/remove-sim-feature/design.md
+  s_ce6e3c551dabc7::t_bc2b1b019ea475 87,89-90,95,97-114,146-147,149
+openspec/changes/remove-sim-feature/proposal.md
+  s_ce6e3c551dabc7::t_f9e2d3241ba933 22,37-39,45,50-51
+openspec/changes/remove-sim-feature/specs/cache-verification/spec.md
+  s_ce6e3c551dabc7::t_8094a8ca09a2bb 1-12
+openspec/changes/remove-sim-feature/specs/core-mailbox/spec.md
+  s_ce6e3c551dabc7::t_252b8f3e7d2977 1-43
+openspec/changes/remove-sim-feature/tasks.md
+  s_ce6e3c551dabc7::t_2b1d9dab533ba6 44-51
+openspec/changes/remove-sim-feature/specs/model-checking/spec.md
+  s_ce6e3c551dabc7::t_0be8fd0e7dddd8 3-27,31-38,48-66,68-84,87-88,92,94-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ed15722246c27d515e77835b54519371da543ea7",
+  "prompts": {},
+  "sessions": {
+    "s_ce6e3c551dabc7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c1a1396d-7095-4d68-872b-9e26e40b7a30",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
