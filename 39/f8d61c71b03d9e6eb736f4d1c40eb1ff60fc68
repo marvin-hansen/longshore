@@ -1,0 +1,119 @@
+crates/longshore/src/lib.rs
+  s_028ea63cc51275::t_077cccab84d0d7 269
+crates/longshore/tests/e2e/t12_mailbox_s3/f27_s3_client_mailbox.rs
+  s_028ea63cc51275::t_5dd7eee3abf5cf 189-190
+crates/longshore_http_client/src/client.rs
+  s_028ea63cc51275::t_d7bf303406a3fd 77
+crates/longshore_http_client/src/client/digest.rs
+  s_028ea63cc51275::t_c9def95c88ba74 77
+crates/longshore_http_client/src/client/events.rs
+  s_028ea63cc51275::t_f71b2f02bb0703 27,124
+crates/longshore_http_client/src/client/start.rs
+  s_028ea63cc51275::t_b4f5db3e33f244 82
+crates/longshore_s3/Cargo.toml
+  s_028ea63cc51275::t_0725f25fd242c5 206-207
+crates/longshore_s3/src/client.rs
+  s_028ea63cc51275::t_7a1880a86407ac 33
+crates/longshore_s3/src/client/exact.rs
+  s_028ea63cc51275::t_859b3750448533 163
+crates/longshore_s3/src/client/object_lock.rs
+  s_028ea63cc51275::t_af4c16440b3c35 9
+crates/longshore_s3/src/client/threads.rs
+  s_028ea63cc51275::t_73c21870333ec2 297,322,324-325,344,352,358,363,369,389
+crates/longshore_s3/src/client/threads/run.rs
+  s_028ea63cc51275::t_9a11816c060ab0 9,191,194,199
+crates/longshore_s3/src/client/threads/setters.rs
+  s_028ea63cc51275::t_2ad4c4751d1c0e 271
+crates/longshore_s3/src/client/worker.rs
+  s_028ea63cc51275::t_1d67d2482198b6 217,266
+crates/longshore_s3/src/client/worker/dispatch.rs
+  s_028ea63cc51275::t_e97ef95edf2d17 36,38,44,71,75,79,84,111
+crates/longshore_s3/src/options.rs
+  s_028ea63cc51275::t_f460ecbef36809 63,154-155,199,237
+crates/longshore_s3/src/options/tests.rs
+  s_028ea63cc51275::t_c2a41f86ec21e1 151
+crates/longshore_s3/src/s3/attempt.rs
+  s_028ea63cc51275::t_170f45156937fe 18,48,50
+crates/longshore_s3/src/s3/digest.rs
+  s_028ea63cc51275::t_4ea16de27861c6 39,49
+crates/longshore_s3/src/s3/exact.rs
+  s_028ea63cc51275::t_c1c9f068fed30d 161
+crates/longshore_s3/src/s3/exact_with.rs
+  s_028ea63cc51275::t_0dca2929724be6 6
+crates/longshore_s3/src/s3/head.rs
+  s_028ea63cc51275::t_72422a5697f125 306
+crates/longshore_s3/src/s3/multipart_ops.rs
+  s_028ea63cc51275::t_9bb1d17e3d503c 207,233-250
+crates/longshore_s3/src/s3/object_ops.rs
+  s_028ea63cc51275::t_ffa654891f0dca 27,139,207,307,335
+crates/longshore_s3/src/s3/outcome.rs
+  s_028ea63cc51275::t_8e8d52c2ff6ee8 374
+crates/longshore_s3/src/s3/rotation.rs
+  s_028ea63cc51275::t_5e2bd091db7c07 58
+crates/longshore_s3/src/s3/slot.rs
+  s_028ea63cc51275::t_f8dd8ea4e16880 119
+crates/longshore_s3/src/s3/submit.rs
+  s_028ea63cc51275::t_5f96189900eaa3 48-49,53,112,234,316-317,327-342
+crates/longshore_s3/src/time/tests.rs
+  s_028ea63cc51275::t_52ac677da41fa1 6
+crates/longshore_s3/tests/client/object_lock.rs
+  s_028ea63cc51275::t_fcf368b8288c1a 7-8
+crates/longshore_s3/tests/store/fields_props.rs
+  s_028ea63cc51275::t_311ab6b34515c2 6-7
+crates/longshore_s3/tests/store/s3_headers.rs
+  s_028ea63cc51275::t_140085b383725e 6,58,163,171,194,204,229,245,272,309,377,483,505,563
+docs/client.md
+  s_028ea63cc51275::t_8899c2a071b201 138
+docs/testing.md
+  s_028ea63cc51275::t_c33c6ef97e8b8f 130-132
+fuzz/Cargo.toml
+  s_028ea63cc51275::t_0747118d5877eb 46
+fuzz/fuzz_targets/s3_fields.rs
+  s_028ea63cc51275::t_958ea295a9299f 7-8,11,17
+fuzz/fuzz_targets/s3_files.rs
+  s_028ea63cc51275::t_bc75a4094cb61e 8-9,11
+openspec/changes/add-s3-object-lock/proposal.md
+  s_028ea63cc51275::t_aa8234772bb5d3 15
+openspec/changes/add-s3-object-lock/specs/high-level-client/spec.md
+  s_028ea63cc51275::t_1c756bb6282086 4
+openspec/changes/remove-s3-cache/proposal.md
+  s_028ea63cc51275::t_99219daec1146b 15,22-43,46-48,50-54
+openspec/changes/remove-s3-cache/tasks.md
+  s_028ea63cc51275::t_0442c748d1cf79 6-7
+openspec/notes/s3-cache/s3-cache-draft.md
+  s_028ea63cc51275::t_d2ea691aba35a3 3-7
+openspec/notes/s3-cache/s3-cache-model.py
+  s_028ea63cc51275::t_caebf06fc0bea8 9-10
+openspec/specs/cache-cluster/spec.md
+  s_028ea63cc51275::t_4658837094cb36 8-12
+openspec/specs/cache-consistency/spec.md
+  s_028ea63cc51275::t_1aaec862927a7a 8-12
+openspec/specs/cache-filling/spec.md
+  s_028ea63cc51275::t_3e795d211590b8 8-12
+openspec/specs/cache-serving/spec.md
+  s_028ea63cc51275::t_0cf8342ad90ebf 8-12
+openspec/specs/cache-storage/spec.md
+  s_028ea63cc51275::t_b11597a912da11 8-12
+openspec/specs/cache-verification/spec.md
+  s_028ea63cc51275::t_581e3d2dff9d09 9-13
+openspec/specs/high-level-client/spec.md
+  s_028ea63cc51275::t_57a13daa23b382 215-218,285-289
+openspec/specs/model-checking/spec.md
+  s_028ea63cc51275::t_ad59fcc4293078 270-273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "39f8d61c71b03d9e6eb736f4d1c40eb1ff60fc68",
+  "prompts": {},
+  "sessions": {
+    "s_028ea63cc51275": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d83ed9b7-ba8e-48a5-814a-94295ae86561",
+        "model": "unknown"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
