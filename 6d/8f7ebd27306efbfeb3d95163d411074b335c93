@@ -1,0 +1,69 @@
+.cargo/mutants.toml
+  s_028ea63cc51275::t_f31a7370f031af 8,14-20
+.github/workflows/ci.yml
+  s_028ea63cc51275::t_d69ee75e340f49 27,114-116,123-124,148,163
+.github/workflows/fuzz.yml
+  s_028ea63cc51275::t_8be2b3165ea598 7-8
+Cargo.toml
+  s_028ea63cc51275::t_005f6ce5f945eb 94
+crates/longshore_http_client/tests/http/s3_semantics.rs
+  s_028ea63cc51275::t_21dff09517d803 10
+crates/longshore_mailbox/tests/mailbox/history.rs
+  s_028ea63cc51275::t_85c3457077a9bf 16
+crates/longshore_s3/tests/client/history.rs
+  s_028ea63cc51275::t_8061a4d0c74896 16
+docs/design.md
+  s_028ea63cc51275::t_45e95eb089e87c 39,56,72
+docs/testing.md
+  s_028ea63cc51275::t_6839853fb33aba 59-70,73-75,89,94,98,105-108,117
+fuzz/Cargo.toml
+  s_028ea63cc51275::t_a07a9811c66ab9 40-43
+openspec/changes/add-http2/design.md
+  s_028ea63cc51275::t_14d5a894e1cf1c 916-917,974
+openspec/changes/remove-s3-cache/proposal.md
+  s_028ea63cc51275::t_d44cfdb30caea5 1,4-11,14-29,32-37
+openspec/changes/remove-s3-cache/specs/cache-cluster/spec.md
+  s_028ea63cc51275::t_9299fdd8b46d1f 1-24
+openspec/changes/remove-s3-cache/specs/cache-consistency/spec.md
+  s_028ea63cc51275::t_346558bc08db97 1-24
+openspec/changes/remove-s3-cache/specs/cache-filling/spec.md
+  s_028ea63cc51275::t_98582bb7afc652 1-24
+openspec/changes/remove-s3-cache/specs/cache-serving/spec.md
+  s_028ea63cc51275::t_b6c4538a05035a 1-40
+openspec/changes/remove-s3-cache/specs/cache-storage/spec.md
+  s_028ea63cc51275::t_6780f88e37ef50 1-4,6-8,10-12,14-16,18-20,22-24,26-28,30-60
+openspec/changes/remove-s3-cache/specs/cache-verification/spec.md
+  s_028ea63cc51275::t_88c8ea1fb84b86 1-16
+openspec/changes/remove-s3-cache/specs/model-checking/spec.md
+  s_028ea63cc51275::t_5b34206421f773 2-12,14-16,18-20,22-33
+openspec/changes/remove-s3-cache/tasks.md
+  s_028ea63cc51275::t_242e43cec361b3 1-10
+openspec/project.md
+  s_028ea63cc51275::t_51b284a7b0a142 9-10,67,74,111-112,133,144-153,159
+scripts/check-package-dev-deps.sh
+  s_028ea63cc51275::t_48dadf5bb3b531 21
+scripts/test-explore.sh
+  s_028ea63cc51275::t_bb4321eea81056 18-24,42,67,73-74,98-99,144
+scripts/test-linux.sh
+  s_028ea63cc51275::t_cb1330d370166b 29
+scripts/test-model.sh
+  s_028ea63cc51275::t_aa211ecf2b8d4e 8,10
+scripts/test-mutants.sh
+  s_028ea63cc51275::t_758653cf890b71 11,51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6d8f7ebd27306efbfeb3d95163d411074b335c93",
+  "prompts": {},
+  "sessions": {
+    "s_028ea63cc51275": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d83ed9b7-ba8e-48a5-814a-94295ae86561",
+        "model": "unknown"
+      },
+      "human_author": "Marvin Hansen <marvin.hansen@gmail.com>"
+    }
+  }
+}
